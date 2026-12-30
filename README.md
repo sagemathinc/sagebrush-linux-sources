@@ -14,7 +14,7 @@ When Claude or Codex works in your browser with [Sagebrush](https://github.com/s
 
 Every file is as its makers published it. Each program is under its own license, which is in its source.
 
-`sources.json` lists every file with its address, size and sha256. The files are in `files`, except the Linux kernel's: it is too large for a Git repository, so it is attached to this repository's Release. To fetch every file from its makers and check it:
+`sources.json` lists every file with its address, size and sha256. The files are in `files`, except the Linux kernel's, `linux-7.3.8.tar.xz`: it is too large for this repository and will be added later. Until then you can fetch it from kernel.org, at the address in `sources.json`, which also has its sha256. To fetch every file from its makers and check it:
 
 ```sh
 python3 sources.py fetch FOLDER
