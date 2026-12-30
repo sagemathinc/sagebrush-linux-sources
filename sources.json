@@ -1,0 +1,3971 @@
+{
+ "note": "The source of the Linux system that Sagebrush serves for Claude and Codex in a browser tab. sources.py fetches and checks these files.",
+ "files": [
+  {
+   "program": "Linux",
+   "version": "7.3.8",
+   "path": "linux/linux-7.3.8.tar.xz",
+   "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+   "size": 162697748,
+   "sha256": "92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec"
+  },
+  {
+   "program": "unkernel",
+   "version": "0.3.0-261211-8c60aa6",
+   "path": "unkernel/unkernel-8c60aa6.tar.gz",
+   "url": "https://codeload.github.com/pithings/unkernel/tar.gz/8c60aa603a3e57e385b2abc7217702faf9a6cf81",
+   "commit": "8c60aa603a3e57e385b2abc7217702faf9a6cf81",
+   "size": 5212804,
+   "sha256": "007b34370ac4c6376f071da8b91fd16b6307edaed3bf1ee2a5078e5fb0653d24"
+  },
+  {
+   "program": "BusyBox",
+   "version": "1.37.0",
+   "path": "busybox/busybox-1.37.0.tar.bz2",
+   "url": "https://busybox.net/downloads/busybox-1.37.0.tar.bz2",
+   "size": 2565764,
+   "sha256": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-awk-fix-handling-of-literal-backslashes-in-replaceme.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-awk-fix-handling-of-literal-backslashes-in-replaceme.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2187,
+   "sha256": "522e48b25b320b854885419f3ee3a092bd58ad2ed111da87a57cafbc8420feae"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-blkdiscard-ship-link-to-sbin-instead-of-usr-bin.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-blkdiscard-ship-link-to-sbin-instead-of-usr-bin.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1100,
+   "sha256": "f490ce643412a33dfd3c92aaaeff501a10c0f78662172d1cf55e5d632b7f8033"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-hexdump-fix-regression-with-n4-e-u.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-hexdump-fix-regression-with-n4-e-u.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1619,
+   "sha256": "c289b3ed7096557846069f6814e063226b2552e6d26a959c9e35116469dddf35"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-init-add-support-for-separate-reboot-action.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-init-add-support-for-separate-reboot-action.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 7263,
+   "sha256": "df5b272582ebf19de062341469ade926b1c747278871190855ac0d16c079f519"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-mount-fix-parsing-proc-mounts-with-long-lines.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-mount-fix-parsing-proc-mounts-with-long-lines.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2098,
+   "sha256": "5971026ad9e4b252370bf4be615f7da6ab146cccc58a7e5cb3f21b92c32ae50d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-netstat-sanitize-process-names.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-netstat-sanitize-process-names.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 970,
+   "sha256": "daf4282120acbc4eb1d90721565d2e01c9ddc3eeeabed4c5f5faa04fe3d33dd3"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-tar-fix-16018-masking-of-potentially-malicious-tar-cpio-content.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-tar-fix-16018-masking-of-potentially-malicious-tar-cpio-content.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3442,
+   "sha256": "8b4262ffbaaa721d3c1d6a2b1deb84a794a99252b1b15e974ec76ccb9eb3c517"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-tar-fix-TOCTOU-symlink-race-condition.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-tar-fix-TOCTOU-symlink-race-condition.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1103,
+   "sha256": "1a65d0870075fc83d58d75e91a2e518d1bee1898083086fb950281eb79b7d3a8"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-tunctl-fix-segfault-on-ioctl-failure.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-tunctl-fix-segfault-on-ioctl-failure.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1387,
+   "sha256": "d8488651d7af4450310dce234bc62cf5737a473478f67e298a1ad50c6205a78c"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0001-wget-add-header-Accept.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0001-wget-add-header-Accept.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3158,
+   "sha256": "0edc53c34e0b7f82efb4010ac417c42c182890088f83944f1fb557ba5826968b"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0002-adduser-default-to-sbin-nologin-as-shell-for-system-.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0002-adduser-default-to-sbin-nologin-as-shell-for-system-.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 789,
+   "sha256": "1f7d95849b0cda0a75d608afca994d782f0a67fe0f1cb47578424ebadeb266c7"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0003-ash-add-built-in-BB_ASH_VERSION-variable.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0003-ash-add-built-in-BB_ASH_VERSION-variable.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3423,
+   "sha256": "9059fe07e7a872ed16e66f9cb711dbfcf4d5d28308f20dd9a6c36956326911c9"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0004-Avoid-redefined-warnings-when-buiding-with-utmps.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0004-Avoid-redefined-warnings-when-buiding-with-utmps.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3226,
+   "sha256": "8ac54787fe6bfeb42a6c13e49b39ac7c61e839c4cea243d273c71ba10f1b4a2c"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0005-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0005-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1313,
+   "sha256": "3d16e43c11fa3afeb441c64129071168ce9a7a9e584fc78ccc18bbae99feda87"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0006-modinfo-add-k-option-for-kernel-version.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0006-modinfo-add-k-option-for-kernel-version.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 4906,
+   "sha256": "6832669fa413d9a236a22bb4d0519e6cc89771a0ef24abd723afd99ce52e900f"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0007-nologin-Install-applet-to-sbin-instead-of-usr-sbin.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0007-nologin-Install-applet-to-sbin-instead-of-usr-sbin.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1064,
+   "sha256": "3bf06e5cdd1a0d4a0ad541c8a838004fd0c4e46e44ad3af6d146ad2f69967d3b"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0008-pgrep-add-support-for-matching-against-UID-and-RUID.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0008-pgrep-add-support-for-matching-against-UID-and-RUID.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 4704,
+   "sha256": "c43b6ede059656adb473481aff2aa29239d232b998f735302e97a324650e77a3"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0009-properly-fix-wget-https-support.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0009-properly-fix-wget-https-support.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2560,
+   "sha256": "4be0a9d28acaa4c117c694a4816fad4a2d3f78e224676dfc2d1407d3ad0dc17a"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0010-fsck-resolve-LABEL-.-UUID-.-spec-to-device.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0010-fsck-resolve-LABEL-.-UUID-.-spec-to-device.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1986,
+   "sha256": "f45615c7a985b30465da5d93a3535404636f45a83cbeefafbd0bcb6b0c86371f"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0011-nslookup-sanitize-all-printed-strings-with-printable.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0011-nslookup-sanitize-all-printed-strings-with-printable.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2412,
+   "sha256": "a1f28268047e9e268f9760f3f3c9bf53f41eb5a712e0922f105dd23b96c00dc7"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0012-ash-exec-busybox.static.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0012-ash-exec-busybox.static.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 841,
+   "sha256": "813555bb69bc9b97ff3d7ec14569eb2763ec16bfd9650bba5f1f08ba5cd4226c"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0013-app-location-for-cpio-vi-and-lspci.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0013-app-location-for-cpio-vi-and-lspci.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1730,
+   "sha256": "7f083b5705dac1cfa80953e32e83aaa65e4234c41a59f1578bfc403a1abf4eed"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0014-udhcpc-set-default-discover-retries-to-5.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0014-udhcpc-set-default-discover-retries-to-5.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2459,
+   "sha256": "3e306b052a2df4134de61012de907893aebeb9cd107e9410e81770d60608c41d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0015-ping-make-ping-work-without-root-privileges.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0015-ping-make-ping-work-without-root-privileges.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 6389,
+   "sha256": "802827589eb1c04f634ba8f69158cf0ba87e41061935ba5047ccc8322bf20f41"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0016-fbsplash-support-console-switching.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0016-fbsplash-support-console-switching.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 5465,
+   "sha256": "4db1b0fe9178c1a04f8ea63a9915db86159120398e8bd619c0231afa303472d4"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0017-fbsplash-support-image-and-bar-alignment-and-positio.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0017-fbsplash-support-image-and-bar-alignment-and-positio.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 5655,
+   "sha256": "d128fa633cfad0845d6bd5f0aee634ab9971b2edd6001ad91d99b3c1be8aee91"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0018-depmod-support-generating-kmod-binary-index-files.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0018-depmod-support-generating-kmod-binary-index-files.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 14161,
+   "sha256": "6817e14f68dae612a91aa7d75e76b1212a5bba8e9cfdff11336e606bdeed98eb"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0019-Add-flag-for-not-following-symlinks-when-recursing.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0019-Add-flag-for-not-following-symlinks-when-recursing.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2471,
+   "sha256": "a4f0e598874e0229071c6fe59380cd6c739d68ecbc74e1eef2de76e60ea49030"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0020-udhcpc-Don-t-background-if-n-is-given.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0020-udhcpc-Don-t-background-if-n-is-given.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3578,
+   "sha256": "3cc2b21429514b57d75e66a48b6e4c2068c931f91e993e8625a8f22d04daad4b"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0021-tests-fix-tarball-creation.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0021-tests-fix-tarball-creation.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1012,
+   "sha256": "dd4c10e0d2a1479d2367cf116e05bda09f0f2921636f65af99428d0cff542412"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0022-tests-musl-doesn-t-seem-to-recognize-UTC0-as-a-timez.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0022-tests-musl-doesn-t-seem-to-recognize-UTC0-as-a-timez.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1258,
+   "sha256": "ab1f225416915acf048a2cce3571dbbe942ecd7b114492401b9e0634567e633a"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0023-Hackfix-to-disable-HW-acceleration-for-MD5-SHA1-on-x.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0023-Hackfix-to-disable-HW-acceleration-for-MD5-SHA1-on-x.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1731,
+   "sha256": "bb9858725f62c1aec9baeeace4a217a4a216ae8488a4a04e92fc225ef4f063c5"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0024-umount-Implement-O-option-to-unmount-by-mount-option.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0024-umount-Implement-O-option-to-unmount-by-mount-option.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 6560,
+   "sha256": "fe1b1ed4983c26960bf9d88062e52f6f1f2735a54d15234361d2b2c53eef14ce"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0025-find-fix-xdev-depth-and-delete.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0025-find-fix-xdev-depth-and-delete.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 8172,
+   "sha256": "d88146dbec6996345b825805408a8c855e616decb4ad25555012b37d605c6b62"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0026-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0026-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 926,
+   "sha256": "34a52455ba3866c43d53558047fa40edba5118218930a3f860d1d343dc7d09a8"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0027-awk-Mark-test-for-handling-of-start-of-word-pattern-.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0027-awk-Mark-test-for-handling-of-start-of-word-pattern-.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1572,
+   "sha256": "f478b2c38a12fad318b43839f4aa97c6116087d4c986ed6ce11320e19b8409c1"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0028-od-Skip-od-B-on-big-endian.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0028-od-Skip-od-B-on-big-endian.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 785,
+   "sha256": "83483a14589224a6f7e7c03883abd8b54d68dc46f00628be59a61ecc68d79067"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0029-ash-reject-unknown-long-options.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0029-ash-reject-unknown-long-options.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1500,
+   "sha256": "4ed1b9592b75abb740878804dc8cc48cffc5e6da6cd6d4319a8c35082b6b1a77"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0030-hexdump-Skip-a-single-test-on-big-endian-systems.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0030-hexdump-Skip-a-single-test-on-big-endian-systems.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1101,
+   "sha256": "a03e66c5768d4fa5acb2778943019c1ccc96c9f7f5b8b56206df917c9d28967c"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0031-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0031-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1225,
+   "sha256": "a4b8e95aefd53ac360bfc898f0f08ca7d86ef5178058a3499783a99e37247412"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0032-lineedit-fix-some-tab-completions-written-to-stdout.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0032-lineedit-fix-some-tab-completions-written-to-stdout.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1551,
+   "sha256": "032a2e416980a21a6dca1b702543b29b675a8ef843998d9c24d31eacb7fc27cb"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0033-lineedit-use-stdout-for-shell-history-builtin.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0033-lineedit-use-stdout-for-shell-history-builtin.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1499,
+   "sha256": "61265873d32d0d0b12c429a736de6c949f0dbcd434e1ead1765bf3fd19cfc084"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0034-adduser-remove-preconfigured-GECOS-full-name-field.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0034-adduser-remove-preconfigured-GECOS-full-name-field.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1602,
+   "sha256": "b1b62318d5b4550c2a4ae6cad74330bbb9159dacdd8f0617759311d9d977dbbf"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/0035-cpio-map-F-to-file-long-option.patch",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/0035-cpio-map-F-to-file-long-option.patch",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 998,
+   "sha256": "6a65af49b8497220eb8ef502167d76bf12a30f7cf1a12eb620041e1efd0747b5"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/APKBUILD",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/APKBUILD",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 24763,
+   "sha256": "c66636bf4e352f905fac121282cf75a02d96b21e6d47242702129bdcef954e9d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/acpid-poweroff.sh",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/acpid-poweroff.sh",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 19,
+   "sha256": "745a5f25dd586f7574f5867fdb3d9b0f7cda97224cadc7a178fc72e26b51b7e7"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/acpid.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/acpid.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 267,
+   "sha256": "e9a57d04084733e20b57c4f17e94e8d277ef42f2836f33d96be1250e9672b2a8"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/acpid.logrotate",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/acpid.logrotate",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 140,
+   "sha256": "d608a3b7715886b5735def0cc50a6359fd364fac2e0e0a459c588c04be471031"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/bbsuid.c",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/bbsuid.c",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 2182,
+   "sha256": "99f6275a53a4005d8f03d87e5361699419b33a52b2b2e2fe1c45e90ab6d51f58"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busybox-extras.post-install",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busybox-extras.post-install",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 79,
+   "sha256": "d9fc2353305920237a46b75c8b184166e6a2f9b6aaba5c96ed80d5234534141c"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busybox-extras.pre-deinstall",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busybox-extras.pre-deinstall",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 195,
+   "sha256": "921289ece87e6a645d15dcd7fea4cd96e3c1a3ad393f7a98f6cad03bb7266aea"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busybox.post-install",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busybox.post-install",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 335,
+   "sha256": "13c120a1c714ecafa7fe1fc748406a89dfffc549118ebce324b53d4bbb4ba75f"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busybox.post-upgrade",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busybox.post-upgrade",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 1640,
+   "sha256": "3cf0a22d2d6c6ed34be6b77ed3973b7c0b7434525744026c0159f5a76f827f49"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busybox.trigger",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busybox.trigger",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 576,
+   "sha256": "c7840b111dd82669de2074ea3c7e345c063928db2bbff650a81289777b3ff98f"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busyboxconfig",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busyboxconfig",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 31637,
+   "sha256": "65b29f6085cd79ab5f032d7e4299534a86c3efad240e78c16186a19bf847fcca"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/busyboxconfig-extras",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/busyboxconfig-extras",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 37893,
+   "sha256": "1d539797a78b17e815acb6afb97e8883fe65d0c094801395c014ac5f7b3a7e98"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/crond.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/crond.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 54,
+   "sha256": "d058d9ed0824f877b4e88158fe25d71ad76fca4b71542c4c6d7991ee2ecd20f8"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/crond.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/crond.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 204,
+   "sha256": "9c7955d5227326ea4a1e55c225606e34d148a831cca3e05b23ad5c58f525c8e0"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/dad.if-up",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/dad.if-up",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 285,
+   "sha256": "2fd20d1bc67d9ee711990002b24f156635a73f56b8935b2f76592938817fa4e7"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/default.script",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/default.script",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 4010,
+   "sha256": "c7b39bba4d7f1ce05dbdeba7d2fd97b96a8c3c0c1ebc0259f641fb8e1c3827d2"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/dnsd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/dnsd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 198,
+   "sha256": "4a2b86475c9a3e06729265093cfc71711575089472b68671fe59158999f829c3"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/httpd.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/httpd.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 347,
+   "sha256": "7dfc9491d4ce0c25aa12785932bd83fc4ceba8c9ed58a5b0f0c4579e84c676ea"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/httpd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/httpd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 278,
+   "sha256": "d29cd14891556fb491481f0e95721573b2ae30b3390b8076540b163c437a1b20"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/inetd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/inetd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 216,
+   "sha256": "bc35f55a9cb9930f5ffbde4cd93037b29a384b155a45a9bd1e1c7ea0a9139138"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/klogd.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/klogd.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 14,
+   "sha256": "f6cd63d6e5f384dcb01a4906c9a0b6c5923794380235dfe0d79b48a686b03c5d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/klogd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/klogd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 280,
+   "sha256": "855bf399d4c689dcb8c67a1062e02f1f925297eb18e7ac6942219ab84330a547"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/loadkmap.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/loadkmap.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 111,
+   "sha256": "85de66e8a23c60061d8ddf20075ce89ae3cab368a4b995aa863a6e9ec552a0d0"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/loadkmap.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/loadkmap.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 293,
+   "sha256": "99f679902e7addf649a54a5cea0cf9aec63922aa886100419c11184339eed22d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/mdev.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/mdev.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 745,
+   "sha256": "754d37775157f138ed8834e041765ee6aed3a14915a783be480d1f34a6d5783d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/ntpd.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/ntpd.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 106,
+   "sha256": "4224e5c6b5ffeb815c15f3e9f17ddaa169d4e6b7da169dbd0939fe06dbe8914d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/ntpd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/ntpd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 305,
+   "sha256": "7c64ee24b972bee7397407955198d3d336c71deb83a784c7e2656709802c0040"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/rdate.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/rdate.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 48,
+   "sha256": "521f5171e20a353e68155620ce7c847c53dcfb7c45ab02d7566efd99cff2dbf2"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/rdate.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/rdate.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 253,
+   "sha256": "0c6eb4dc269386472f475cf9c549ba53b73aa33f044fbfb3b6bc6dd2574bb341"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/securetty",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/securetty",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 156,
+   "sha256": "713fcea5109728883b9147e822429133fcc8b5e253afd3c2a197b10cd0bc3b4d"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/ssl_client.c",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/ssl_client.c",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 3418,
+   "sha256": "f36fb83637a12fe0706f828a3e9a4181ac6ed452b59d5d30fcf4dbe1884b8aed"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/syslog.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/syslog.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 18,
+   "sha256": "47b6e2ae625578903f8cf78410a981ab3103cb6de156a853034c57363bf39e0a"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/syslog.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/syslog.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 292,
+   "sha256": "f5e471c5bf96a706655b043516403f7aabe2c893f9597e345aa625b6a6375a7f"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/udhcpc.conf",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/udhcpc.conf",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 287,
+   "sha256": "5b372209e01cda07c87b8afa6d1ab3d7e8daf18a1f2332d744203a6dc289eb1a"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/udhcpd.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/udhcpd.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 202,
+   "sha256": "5c2d05f2cb2a47847c345881ea41de15afe7d1c10f76f8e3cbbadeb0cba4dc50"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/watchdog.confd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/watchdog.confd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 40,
+   "sha256": "77f6f9069afdbb477a7e822aa2c7265d64fd22fdd9338bb3beb0cee901d202ce"
+  },
+  {
+   "program": "BusyBox, Alpine's changes",
+   "version": "1.37.0-r32",
+   "path": "busybox/alpine/watchdog.initd",
+   "url": "https://raw.githubusercontent.com/alpinelinux/aports/b52cea3aa8201f39769a614bd1a3d422eafc8a1c/main/busybox/watchdog.initd",
+   "commit": "b52cea3aa8201f39769a614bd1a3d422eafc8a1c",
+   "size": 315,
+   "sha256": "8bf9f4caa14f2e0a1ded5f76130bfec07c325e89045e5ba6fc10f890270b5752"
+  },
+  {
+   "program": "virglrenderer",
+   "version": "1.3.0",
+   "path": "virglrenderer/virglrenderer-1.3.0.tar.gz",
+   "url": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.3.0/virglrenderer-1.3.0.tar.gz",
+   "size": 1255305,
+   "sha256": "065bc56e89e6f631f96101cd62eba0748e48eb888b434edc86e89d05395e76f3"
+  },
+  {
+   "program": "wland",
+   "version": "0.1.0-261208-e72f4c9",
+   "path": "wland/wland-e72f4c9.tar.gz",
+   "url": "https://codeload.github.com/pithings/wland/tar.gz/e72f4c9c7577b7549a80096d028f5d255aa86df0",
+   "commit": "e72f4c9c7577b7549a80096d028f5d255aa86df0",
+   "size": 1243402,
+   "sha256": "51531a7745f64918f5e17b2c31d6421469e2135876277a9c1f34667b803570a8"
+  },
+  {
+   "program": "xwayland-satellite",
+   "version": "0.8.3",
+   "path": "xwayland-satellite/xwayland-satellite-0.8.3.tar.gz",
+   "url": "https://codeload.github.com/Supreeeme/xwayland-satellite/tar.gz/b83eab900644e4c7c77982ce3d44cb490f0c5e1d",
+   "commit": "b83eab900644e4c7c77982ce3d44cb490f0c5e1d",
+   "size": 223317,
+   "sha256": "45f06d0c7017d793fa20c85a6fa7e8b26ad3c681c579d455f697faddf3c57bdf"
+  },
+  {
+   "program": "acl (Debian)",
+   "version": "2.3.2-2",
+   "path": "debian/acl/acl_2.3.2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/2674394a4061791c77d80fd2089a39c3675a5980",
+   "size": 371680,
+   "sha1": "2674394a4061791c77d80fd2089a39c3675a5980",
+   "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd"
+  },
+  {
+   "program": "acl (Debian)",
+   "version": "2.3.2-2",
+   "path": "debian/acl/acl_2.3.2.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/884c1cae6bbc52db9deba2f5523f6624df796201",
+   "size": 833,
+   "sha1": "884c1cae6bbc52db9deba2f5523f6624df796201",
+   "sha256": "184c6a903490885a096095db67b433a04542c6569f167cbe8115268c0f227273"
+  },
+  {
+   "program": "acl (Debian)",
+   "version": "2.3.2-2",
+   "path": "debian/acl/acl_2.3.2-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a69f6cb6c5eeb21e17debd698968c5c9c03782b6",
+   "size": 24296,
+   "sha1": "a69f6cb6c5eeb21e17debd698968c5c9c03782b6",
+   "sha256": "e27b6e194c0a7554595d76f96acdceb800631bdc46c36457b73bc7e4a0c5f2ee"
+  },
+  {
+   "program": "acl (Debian)",
+   "version": "2.3.2-2",
+   "path": "debian/acl/acl_2.3.2-2.dsc",
+   "url": "https://snapshot.debian.org/file/a78c0a5e511ee122ba5976bbd7cabeff0fd7cbe6",
+   "size": 2604,
+   "sha1": "a78c0a5e511ee122ba5976bbd7cabeff0fd7cbe6",
+   "sha256": "1f42130ccb5442fe2db2aee1dcc03c51a31512dd2519a38e8fc9270c5abbc807"
+  },
+  {
+   "program": "apparmor (Debian)",
+   "version": "4.1.0-1",
+   "path": "debian/apparmor/apparmor_4.1.0.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/244e8d6fca8b7b736949b87fadeffded08d86c5f",
+   "size": 870,
+   "sha1": "244e8d6fca8b7b736949b87fadeffded08d86c5f",
+   "sha256": "9c606402ec543f494c43ee9707f993da21a0ac68dccd8cdd4ca3e308b436addb"
+  },
+  {
+   "program": "apparmor (Debian)",
+   "version": "4.1.0-1",
+   "path": "debian/apparmor/apparmor_4.1.0-1.dsc",
+   "url": "https://snapshot.debian.org/file/24d37928cc39329baa79e6a8b0207c1ca048f267",
+   "size": 3269,
+   "sha1": "24d37928cc39329baa79e6a8b0207c1ca048f267",
+   "sha256": "db02d7e4a32280d01ee91aaf5b38f31a9b12f3ebf187c74ccd5f903dbde32b50"
+  },
+  {
+   "program": "apparmor (Debian)",
+   "version": "4.1.0-1",
+   "path": "debian/apparmor/apparmor_4.1.0-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b3368fd15d2fa0dde6a182b95eaaf1de21312131",
+   "size": 93168,
+   "sha1": "b3368fd15d2fa0dde6a182b95eaaf1de21312131",
+   "sha256": "85d693ea43458bd07a98fe9504ae6a2da309cb5820eef62871e1a6ed43d34084"
+  },
+  {
+   "program": "apparmor (Debian)",
+   "version": "4.1.0-1",
+   "path": "debian/apparmor/apparmor_4.1.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/bb8a35f263cdf8cb9eb8f689d5ebc7cea0555e36",
+   "size": 8496942,
+   "sha1": "bb8a35f263cdf8cb9eb8f689d5ebc7cea0555e36",
+   "sha256": "c4422381941a6f30b7a5c9ee1defb7bc4efe3adbee3f99d642aa6e9bb8bcffcf"
+  },
+  {
+   "program": "apt (Debian)",
+   "version": "3.0.4",
+   "path": "debian/apt/apt_3.0.4.dsc",
+   "url": "https://snapshot.debian.org/file/10cfc55acc4632dce0336edd1a40ad51b46ea50a",
+   "size": 3091,
+   "sha1": "10cfc55acc4632dce0336edd1a40ad51b46ea50a",
+   "sha256": "efc029dbfb0e264dfb38a8bf34398a8d3709cd35a463c270153b59e2e4ffb404"
+  },
+  {
+   "program": "apt (Debian)",
+   "version": "3.0.4",
+   "path": "debian/apt/apt_3.0.4.tar.xz",
+   "url": "https://snapshot.debian.org/file/b1e9d1bda2a44fef4ea8db7e78c7b89765905631",
+   "size": 2423460,
+   "sha1": "b1e9d1bda2a44fef4ea8db7e78c7b89765905631",
+   "sha256": "e853aec49afbe520ebcd4dbcbc98e1c55262c6bf1c119cf43e6aec69752443c6"
+  },
+  {
+   "program": "attr (Debian)",
+   "version": "1:2.5.2-3",
+   "path": "debian/attr/attr_2.5.2-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/9f7fbe109938c86fa973dae5e77f3bda24d0574c",
+   "size": 32260,
+   "sha1": "9f7fbe109938c86fa973dae5e77f3bda24d0574c",
+   "sha256": "153f98c87575277ea021e24dae36293b7738699174438a2060b47e8312b771e3"
+  },
+  {
+   "program": "attr (Debian)",
+   "version": "1:2.5.2-3",
+   "path": "debian/attr/attr_2.5.2-3.dsc",
+   "url": "https://snapshot.debian.org/file/cd31cdd7a10abf9f6edd5a3050bed9eaf4cd4c9d",
+   "size": 2576,
+   "sha1": "cd31cdd7a10abf9f6edd5a3050bed9eaf4cd4c9d",
+   "sha256": "c2ae3e15db059029030ddf4fdac179d8f90d423f2310a6ef8c745ba28ac18b0a"
+  },
+  {
+   "program": "attr (Debian)",
+   "version": "1:2.5.2-3",
+   "path": "debian/attr/attr_2.5.2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/dfced877779583861401389eea82dfeb88cb5d3a",
+   "size": 334180,
+   "sha1": "dfced877779583861401389eea82dfeb88cb5d3a",
+   "sha256": "f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b"
+  },
+  {
+   "program": "attr (Debian)",
+   "version": "1:2.5.2-3",
+   "path": "debian/attr/attr_2.5.2.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/eee0e22675431900d88d16eab9d76c122cffb89e",
+   "size": 833,
+   "sha1": "eee0e22675431900d88d16eab9d76c122cffb89e",
+   "sha256": "eeac729088d3c6379e91b7596cb3582e46b047c47f0fa3c5c77f9c9e84dc3a4c"
+  },
+  {
+   "program": "audit (Debian)",
+   "version": "1:4.0.2-2+deb13u1",
+   "path": "debian/audit/audit_4.0.2-2+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/65bf7227fb8ee21bdbdf6d9493ad0ceb6a25acc4",
+   "size": 25008,
+   "sha1": "65bf7227fb8ee21bdbdf6d9493ad0ceb6a25acc4",
+   "sha256": "ab39cb2d6dc6b0440da37f085b643dffc86d8cc5370b5cc6502d36b53edaa862"
+  },
+  {
+   "program": "audit (Debian)",
+   "version": "1:4.0.2-2+deb13u1",
+   "path": "debian/audit/audit_4.0.2-2+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/f318926afbbfa4cc8f96188d7907199116567d72",
+   "size": 2761,
+   "sha1": "f318926afbbfa4cc8f96188d7907199116567d72",
+   "sha256": "f72198219d4a50967e328a143c9c0a7ba981c8f3790b2880465b8a80ac33850e"
+  },
+  {
+   "program": "audit (Debian)",
+   "version": "1:4.0.2-2+deb13u1",
+   "path": "debian/audit/audit_4.0.2.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/fcb0bdecdaa649d1e688196713a824c332f37d65",
+   "size": 1198769,
+   "sha1": "fcb0bdecdaa649d1e688196713a824c332f37d65",
+   "sha256": "d5d1b5d50ee4a2d0d17875bc6ae6bd6a7d5b34d9557ea847a39faec531faaa0a"
+  },
+  {
+   "program": "base-files (Debian)",
+   "version": "13.8+deb13u7",
+   "path": "debian/base-files/base-files_13.8+deb13u7.dsc",
+   "url": "https://snapshot.debian.org/file/09c6e9bef6e1c0234e4cd91d2a7ac5d52f6dc8b3",
+   "size": 1247,
+   "sha1": "09c6e9bef6e1c0234e4cd91d2a7ac5d52f6dc8b3",
+   "sha256": "6240b5a02fc32bd6d925bb7776e00c467e80d930f8cf3c4a20c299ce692dc7e4"
+  },
+  {
+   "program": "base-files (Debian)",
+   "version": "13.8+deb13u7",
+   "path": "debian/base-files/base-files_13.8+deb13u7.tar.xz",
+   "url": "https://snapshot.debian.org/file/967e7c01534a5ffee64590239c8c22371619c1aa",
+   "size": 83444,
+   "sha1": "967e7c01534a5ffee64590239c8c22371619c1aa",
+   "sha256": "be32803b9408ac9aa46b96f68c83ee45e88d04d89854a87999986efc4cb34c69"
+  },
+  {
+   "program": "base-passwd (Debian)",
+   "version": "3.6.7",
+   "path": "debian/base-passwd/base-passwd_3.6.7.tar.xz",
+   "url": "https://snapshot.debian.org/file/96b8461fab82edcbd97e75db607c4c134b40e990",
+   "size": 60872,
+   "sha1": "96b8461fab82edcbd97e75db607c4c134b40e990",
+   "sha256": "cf869870fed7862b57bfa9e99cd5cd6f365e2349705a1b65af7fc182629bd1ab"
+  },
+  {
+   "program": "base-passwd (Debian)",
+   "version": "3.6.7",
+   "path": "debian/base-passwd/base-passwd_3.6.7.dsc",
+   "url": "https://snapshot.debian.org/file/c9a3fe0b6da25cfac124b9ace5c5882606f9235b",
+   "size": 1891,
+   "sha1": "c9a3fe0b6da25cfac124b9ace5c5882606f9235b",
+   "sha256": "23dafe71f85d7595d9e20efba17729c1c975a33bd469cf09bfad9e96b1f542f3"
+  },
+  {
+   "program": "bash (Debian)",
+   "version": "5.2.37-2",
+   "path": "debian/bash/bash_5.2.37-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a1af1bbde88b868738d336b2804dbbe72cebe648",
+   "size": 88360,
+   "sha1": "a1af1bbde88b868738d336b2804dbbe72cebe648",
+   "sha256": "42e03ef523258b61fa765b8c9719d7bf461f2a274260d07fbe45ca7e4627923a"
+  },
+  {
+   "program": "bash (Debian)",
+   "version": "5.2.37-2",
+   "path": "debian/bash/bash_5.2.37.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/cf4da6fb3798f10b9510ab13fc69a5a9bf75e86e",
+   "size": 5600932,
+   "sha1": "cf4da6fb3798f10b9510ab13fc69a5a9bf75e86e",
+   "sha256": "370704c9c859f4060b7df19055e43bb9b5fa09d887699cf6ba87885c5485d36a"
+  },
+  {
+   "program": "bash (Debian)",
+   "version": "5.2.37-2",
+   "path": "debian/bash/bash_5.2.37-2.dsc",
+   "url": "https://snapshot.debian.org/file/d32750d217c43dabc3b63b1d6431071e6cd506dc",
+   "size": 2162,
+   "sha1": "d32750d217c43dabc3b63b1d6431071e6cd506dc",
+   "sha256": "7e5f6d5a26093e812f8841d5cf3245054102e86986017d8edd859417b03707f9"
+  },
+  {
+   "program": "brotli (Debian)",
+   "version": "1.1.0-2+deb13u1",
+   "path": "debian/brotli/brotli_1.1.0-2+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/01a075ff6eea245f1e32fea5ab42dcae8e9ff9a2",
+   "size": 7764,
+   "sha1": "01a075ff6eea245f1e32fea5ab42dcae8e9ff9a2",
+   "sha256": "848994612c6eb5e413d7df0e307ec7661855f5383c8cd10507e890fb7ee809ff"
+  },
+  {
+   "program": "brotli (Debian)",
+   "version": "1.1.0-2+deb13u1",
+   "path": "debian/brotli/brotli_1.1.0-2+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/a3d0de606950140a8d02a17dc643e97743ce3093",
+   "size": 2469,
+   "sha1": "a3d0de606950140a8d02a17dc643e97743ce3093",
+   "sha256": "64a1cd7422150e5c639d9892d6ffa837438b341f521e68ac4e75f6ef4eca49a2"
+  },
+  {
+   "program": "brotli (Debian)",
+   "version": "1.1.0-2+deb13u1",
+   "path": "debian/brotli/brotli_1.1.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/c1a06bd9cb912a8b5f07b2bd504af78ec6d0335c",
+   "size": 512036,
+   "sha1": "c1a06bd9cb912a8b5f07b2bd504af78ec6d0335c",
+   "sha256": "10973f4b4199eafa1d5735ef661ddb2ec2f97319ee9fd1824d4aabe08cff5265"
+  },
+  {
+   "program": "bzip2 (Debian)",
+   "version": "1.0.8-6",
+   "path": "debian/bzip2/bzip2_1.0.8-6.debian.tar.bz2",
+   "url": "https://snapshot.debian.org/file/339a767cb2f05ec32402bae7269d98fd14413428",
+   "size": 26991,
+   "sha1": "339a767cb2f05ec32402bae7269d98fd14413428",
+   "sha256": "648ed0dac9a041ba6951e0cca521628aa39947cefee78139f7b934a5dc502095"
+  },
+  {
+   "program": "bzip2 (Debian)",
+   "version": "1.0.8-6",
+   "path": "debian/bzip2/bzip2_1.0.8.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/bf7badf7e248e0ecf465d33c2f5aeec774209227",
+   "size": 810029,
+   "sha1": "bf7badf7e248e0ecf465d33c2f5aeec774209227",
+   "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+  },
+  {
+   "program": "bzip2 (Debian)",
+   "version": "1.0.8-6",
+   "path": "debian/bzip2/bzip2_1.0.8-6.dsc",
+   "url": "https://snapshot.debian.org/file/d6f4c6bc376a703658ee6a6811c4e876944c3f13",
+   "size": 1604,
+   "sha1": "d6f4c6bc376a703658ee6a6811c4e876944c3f13",
+   "sha256": "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820"
+  },
+  {
+   "program": "ca-certificates (Debian)",
+   "version": "20250419+deb13u1",
+   "path": "debian/ca-certificates/ca-certificates_20250419+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/44effdeab045b9b4749c3e21df2308a2ef7587ee",
+   "size": 1924,
+   "sha1": "44effdeab045b9b4749c3e21df2308a2ef7587ee",
+   "sha256": "347487e99c0b9f09150c8d78ad03e3552545c3904d5e0d7f731ef2ef79d484d4"
+  },
+  {
+   "program": "ca-certificates (Debian)",
+   "version": "20250419+deb13u1",
+   "path": "debian/ca-certificates/ca-certificates_20250419+deb13u1.tar.xz",
+   "url": "https://snapshot.debian.org/file/9cb42f4ec253537eabfaafcd81dfdb7264810b0f",
+   "size": 277284,
+   "sha1": "9cb42f4ec253537eabfaafcd81dfdb7264810b0f",
+   "sha256": "1b2e3d0b90cfc62ac8033d64e18ea4649fbb2a01c937c9ac9d36e762da6b9446"
+  },
+  {
+   "program": "cdebconf (Debian)",
+   "version": "0.280",
+   "path": "debian/cdebconf/cdebconf_0.280.dsc",
+   "url": "https://snapshot.debian.org/file/94a37e191c3df033a9ae39bfbe6d7acd11c8d996",
+   "size": 2703,
+   "sha1": "94a37e191c3df033a9ae39bfbe6d7acd11c8d996",
+   "sha256": "36cdaa45fca445d2164fbdd81faad9918d748fa703678d8af237354d5744b1d1"
+  },
+  {
+   "program": "cdebconf (Debian)",
+   "version": "0.280",
+   "path": "debian/cdebconf/cdebconf_0.280.tar.xz",
+   "url": "https://snapshot.debian.org/file/eaddf7a38a41aa060d81a5cdf659561d1ab0a4e3",
+   "size": 286132,
+   "sha1": "eaddf7a38a41aa060d81a5cdf659561d1ab0a4e3",
+   "sha256": "c42115131939845e452a323ceded937efad3b2e3e1b80a1a186f9d5c494a43a2"
+  },
+  {
+   "program": "coreutils (Debian)",
+   "version": "9.7-3",
+   "path": "debian/coreutils/coreutils_9.7.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/10ba8173099a993fdb9cac8a7a3042b455ce54f5",
+   "size": 833,
+   "sha1": "10ba8173099a993fdb9cac8a7a3042b455ce54f5",
+   "sha256": "5070e9428bd372a7fa1f66b395b81092bb40c98f9f56a2e2bc55c47fd387e901"
+  },
+  {
+   "program": "coreutils (Debian)",
+   "version": "9.7-3",
+   "path": "debian/coreutils/coreutils_9.7-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/850e25c476de51e09af13540425ec42669d0a210",
+   "size": 26820,
+   "sha1": "850e25c476de51e09af13540425ec42669d0a210",
+   "sha256": "483f77876a080577f63da1d004cc1cf17d16df65d6925aefdd3294c6101eccfb"
+  },
+  {
+   "program": "coreutils (Debian)",
+   "version": "9.7-3",
+   "path": "debian/coreutils/coreutils_9.7-3.dsc",
+   "url": "https://snapshot.debian.org/file/8cab01ea1c688c66c5b76274f92f6a36d27aba71",
+   "size": 2122,
+   "sha1": "8cab01ea1c688c66c5b76274f92f6a36d27aba71",
+   "sha256": "c3a207e3aaad165765c7a6fab89045f5fd20035fea6830b9f9ebbb92ebfbff89"
+  },
+  {
+   "program": "coreutils (Debian)",
+   "version": "9.7-3",
+   "path": "debian/coreutils/coreutils_9.7.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/920791e12e7471479565a066e116a087edcc0df9",
+   "size": 6158960,
+   "sha1": "920791e12e7471479565a066e116a087edcc0df9",
+   "sha256": "e8bb26ad0293f9b5a1fc43fb42ba970e312c66ce92c1b0b16713d7500db251bf"
+  },
+  {
+   "program": "curl (Debian)",
+   "version": "8.14.1-2+deb13u7",
+   "path": "debian/curl/curl_8.14.1-2+deb13u7.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/9fa1a72b0d02518e702f769134015c878717c56c",
+   "size": 75756,
+   "sha1": "9fa1a72b0d02518e702f769134015c878717c56c",
+   "sha256": "e0f627ee2b9ae61078b2835edc25c8b94a0b57e180a1bc72dd8636ef260c370b"
+  },
+  {
+   "program": "curl (Debian)",
+   "version": "8.14.1-2+deb13u7",
+   "path": "debian/curl/curl_8.14.1-2+deb13u7.dsc",
+   "url": "https://snapshot.debian.org/file/a52b26b71ab211b478dbcd7c1399578b52d912d4",
+   "size": 3263,
+   "sha1": "a52b26b71ab211b478dbcd7c1399578b52d912d4",
+   "sha256": "a559b829ff852b2ee1ac0e448b5d9c18e0f94875bc820d037609d4d807ac6f57"
+  },
+  {
+   "program": "curl (Debian)",
+   "version": "8.14.1-2+deb13u7",
+   "path": "debian/curl/curl_8.14.1.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/c892a3257a40081f754b33e6a10eca2453860307",
+   "size": 488,
+   "sha1": "c892a3257a40081f754b33e6a10eca2453860307",
+   "sha256": "39cc2ec8ddc39d04e3e7101bbed46d858d0875cbb297a6bfa20959fa2bc7d5c7"
+  },
+  {
+   "program": "curl (Debian)",
+   "version": "8.14.1-2+deb13u7",
+   "path": "debian/curl/curl_8.14.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/d84a4b8baf1baaca33e31e809f5e770deb727c2f",
+   "size": 4250332,
+   "sha1": "d84a4b8baf1baaca33e31e809f5e770deb727c2f",
+   "sha256": "6766ada7101d292b42b8b15681120acd68effa4a9660935853cf6d61f0d984d4"
+  },
+  {
+   "program": "cyrus-sasl2 (Debian)",
+   "version": "2.1.28+dfsg1-9",
+   "path": "debian/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/297ba17d605b880a9a9beb8b08abc0cf90945c40",
+   "size": 794540,
+   "sha1": "297ba17d605b880a9a9beb8b08abc0cf90945c40",
+   "sha256": "e796a5d85d1a85e1b433d43504e467f9075c7ebc0b45730a3996cf11b1deada4"
+  },
+  {
+   "program": "cyrus-sasl2 (Debian)",
+   "version": "2.1.28+dfsg1-9",
+   "path": "debian/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1-9.dsc",
+   "url": "https://snapshot.debian.org/file/2f08868e2d7e0632213ee739e5bef3576e451607",
+   "size": 3306,
+   "sha1": "2f08868e2d7e0632213ee739e5bef3576e451607",
+   "sha256": "179cda376ee9f9a54098f902174299dd183ae78c703f72b86bd4c3297db4c153"
+  },
+  {
+   "program": "cyrus-sasl2 (Debian)",
+   "version": "2.1.28+dfsg1-9",
+   "path": "debian/cyrus-sasl2/cyrus-sasl2_2.1.28+dfsg1-9.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/86f90d7e834a9c0084ab3f10746c284f9e741d35",
+   "size": 99180,
+   "sha1": "86f90d7e834a9c0084ab3f10746c284f9e741d35",
+   "sha256": "8215afa01ee2907da0a650bfa6b9cf0fae12f2611a098eedd853b5e71adf6623"
+  },
+  {
+   "program": "dash (Debian)",
+   "version": "0.5.12-12",
+   "path": "debian/dash/dash_0.5.12-12.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/0302a1006f740bc89faf8f4cf3d8f3f5dd1cbfd2",
+   "size": 47300,
+   "sha1": "0302a1006f740bc89faf8f4cf3d8f3f5dd1cbfd2",
+   "sha256": "a278acb5d9a1f5d9a086d36a547287cbf3105b8f33c0e62d86d264decf5ba1ad"
+  },
+  {
+   "program": "dash (Debian)",
+   "version": "0.5.12-12",
+   "path": "debian/dash/dash_0.5.12-12.dsc",
+   "url": "https://snapshot.debian.org/file/6dfbaf7435adb82d03033aabb3f06783fc7cbb23",
+   "size": 1460,
+   "sha1": "6dfbaf7435adb82d03033aabb3f06783fc7cbb23",
+   "sha256": "589efc4d87a4ae4745c273bdb33198d7c4f28a71736a8ece81d3677cf9c6e5ce"
+  },
+  {
+   "program": "dash (Debian)",
+   "version": "0.5.12-12",
+   "path": "debian/dash/dash_0.5.12.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/e15444a93853f693774df003f87d9040ab600a5e",
+   "size": 246054,
+   "sha1": "e15444a93853f693774df003f87d9040ab600a5e",
+   "sha256": "6a474ac46e8b0b32916c4c60df694c82058d3297d8b385b74508030ca4a8f28a"
+  },
+  {
+   "program": "db5.3 (Debian)",
+   "version": "5.3.28+dfsg2-9",
+   "path": "debian/db5.3/db5.3_5.3.28+dfsg2-9.dsc",
+   "url": "https://snapshot.debian.org/file/5a9565fb65d95f3c03d77fe053950451242c133f",
+   "size": 2373,
+   "sha1": "5a9565fb65d95f3c03d77fe053950451242c133f",
+   "sha256": "045f392c75dffc9d4f3bd44978b90ca8d45b935cf0ae4202bf79a760f2ce07b1"
+  },
+  {
+   "program": "db5.3 (Debian)",
+   "version": "5.3.28+dfsg2-9",
+   "path": "debian/db5.3/db5.3_5.3.28+dfsg2-9.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b22b47d5420774557ddbed0a50f1e2d9f100c911",
+   "size": 36412,
+   "sha1": "b22b47d5420774557ddbed0a50f1e2d9f100c911",
+   "sha256": "21fe6ee0491c83d0c34fe52e0e0e423946172eff68262584a0cc8ef880c36b74"
+  },
+  {
+   "program": "db5.3 (Debian)",
+   "version": "5.3.28+dfsg2-9",
+   "path": "debian/db5.3/db5.3_5.3.28+dfsg2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/c2e52e52021c4df2ebff57f1fb68e2879d65376a",
+   "size": 21287688,
+   "sha1": "c2e52e52021c4df2ebff57f1fb68e2879d65376a",
+   "sha256": "ad41b507415dec8316e828b2230242af2251d2c86eefa3c7aa9ef47c5239ef33"
+  },
+  {
+   "program": "dbus (Debian)",
+   "version": "1.16.2-2",
+   "path": "debian/dbus/dbus_1.16.2-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/d439f84abaeb7656484d60cc6700aac2fdab83d8",
+   "size": 66364,
+   "sha1": "d439f84abaeb7656484d60cc6700aac2fdab83d8",
+   "sha256": "f774fe3bd1ac24265e17c70999bfa26a92a15f2fb72e1fb8c64fa5d436fb9119"
+  },
+  {
+   "program": "dbus (Debian)",
+   "version": "1.16.2-2",
+   "path": "debian/dbus/dbus_1.16.2-2.dsc",
+   "url": "https://snapshot.debian.org/file/ec2c14df4f3e59cab6ce7bba049ba3b2fbf9c53b",
+   "size": 3712,
+   "sha1": "ec2c14df4f3e59cab6ce7bba049ba3b2fbf9c53b",
+   "sha256": "4bc35ba286891589d8ed9368da3d81db2a4d387144919850e4ea8e9ae2cf0364"
+  },
+  {
+   "program": "dbus (Debian)",
+   "version": "1.16.2-2",
+   "path": "debian/dbus/dbus_1.16.2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/f44e9a36af548909e46aec8b29b965aeabc3bfbd",
+   "size": 1115644,
+   "sha1": "f44e9a36af548909e46aec8b29b965aeabc3bfbd",
+   "sha256": "0ba2a1a4b16afe7bceb2c07e9ce99a8c2c3508e5dec290dbb643384bd6beb7e2"
+  },
+  {
+   "program": "dbus (Debian)",
+   "version": "1.16.2-2",
+   "path": "debian/dbus/dbus_1.16.2.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/f61d50bd8831e1941f9254a252685fe87b6c8651",
+   "size": 833,
+   "sha1": "f61d50bd8831e1941f9254a252685fe87b6c8651",
+   "sha256": "108723e6bb2b0655abcb8ec7b06d27918bd7ac215f835ba086b45f9780cb529b"
+  },
+  {
+   "program": "debconf (Debian)",
+   "version": "1.5.91",
+   "path": "debian/debconf/debconf_1.5.91.tar.xz",
+   "url": "https://snapshot.debian.org/file/0cd43ac0c9b8d69755c00876128ca1c969d35997",
+   "size": 609964,
+   "sha1": "0cd43ac0c9b8d69755c00876128ca1c969d35997",
+   "sha256": "18f3f43924ccc870be483d7c5f1a9be59e51ae1da403059d654666b5a175bf15"
+  },
+  {
+   "program": "debconf (Debian)",
+   "version": "1.5.91",
+   "path": "debian/debconf/debconf_1.5.91.dsc",
+   "url": "https://snapshot.debian.org/file/258e67779a4053a81b60528b1dd4e25b587d2fcf",
+   "size": 2035,
+   "sha1": "258e67779a4053a81b60528b1dd4e25b587d2fcf",
+   "sha256": "1aa3ceaef24ef533cfffe7f9ca750c6325dbaea86a7abca77cb4439ceae930d8"
+  },
+  {
+   "program": "debian-archive-keyring (Debian)",
+   "version": "2025.1",
+   "path": "debian/debian-archive-keyring/debian-archive-keyring_2025.1.dsc",
+   "url": "https://snapshot.debian.org/file/1629ea8905ffbf6d25ce63553d086c2db6fc2835",
+   "size": 1267,
+   "sha1": "1629ea8905ffbf6d25ce63553d086c2db6fc2835",
+   "sha256": "09604bd8d4562a1e942e5d1a19a6b82447cbdeb2e7c7f0df7c32a2503647ea47"
+  },
+  {
+   "program": "debian-archive-keyring (Debian)",
+   "version": "2025.1",
+   "path": "debian/debian-archive-keyring/debian-archive-keyring_2025.1.tar.xz",
+   "url": "https://snapshot.debian.org/file/dc99ba5c567a918dbc1f7c10c45964c95a3a9773",
+   "size": 138248,
+   "sha1": "dc99ba5c567a918dbc1f7c10c45964c95a3a9773",
+   "sha256": "2d019c3fa19c42da4d37571e473c296286dad0214cb3bd5cafd99f04a8bf5471"
+  },
+  {
+   "program": "debianutils (Debian)",
+   "version": "5.23.2",
+   "path": "debian/debianutils/debianutils_5.23.2.dsc",
+   "url": "https://snapshot.debian.org/file/617a03e001015cdb7651df4ddbf5b22d0f716271",
+   "size": 1908,
+   "sha1": "617a03e001015cdb7651df4ddbf5b22d0f716271",
+   "sha256": "471b65deec232bb033f3e3e06d5bf64dac0ced474c6fd61d41538f3f3de876f8"
+  },
+  {
+   "program": "debianutils (Debian)",
+   "version": "5.23.2",
+   "path": "debian/debianutils/debianutils_5.23.2.tar.xz",
+   "url": "https://snapshot.debian.org/file/7432fd03bb106c03e2c6e34ffc042a5f83ae7652",
+   "size": 82376,
+   "sha1": "7432fd03bb106c03e2c6e34ffc042a5f83ae7652",
+   "sha256": "79e524b7526dba2ec5c409d0ee52ebec135815cf5b2907375d444122e0594b69"
+  },
+  {
+   "program": "diffutils (Debian)",
+   "version": "1:3.10-4",
+   "path": "debian/diffutils/diffutils_3.10-4.dsc",
+   "url": "https://snapshot.debian.org/file/0cb61e8a7c5802e7bf8c70c9168105d9eebec476",
+   "size": 1875,
+   "sha1": "0cb61e8a7c5802e7bf8c70c9168105d9eebec476",
+   "sha256": "087b414ddfc92161a30186926bc4b4ac02c7cba589b0323561cacd54c8b48392"
+  },
+  {
+   "program": "diffutils (Debian)",
+   "version": "1:3.10-4",
+   "path": "debian/diffutils/diffutils_3.10.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/7712d36db350c347a6c44bd1483996f84ac3bc52",
+   "size": 833,
+   "sha1": "7712d36db350c347a6c44bd1483996f84ac3bc52",
+   "sha256": "a94faf8f1baa04ff220f7b2ccb137c16337284e023ebc4a1d5df475c08d810f7"
+  },
+  {
+   "program": "diffutils (Debian)",
+   "version": "1:3.10-4",
+   "path": "debian/diffutils/diffutils_3.10-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/82f441d0158e30c292ee6039abda0168e983bd55",
+   "size": 14304,
+   "sha1": "82f441d0158e30c292ee6039abda0168e983bd55",
+   "sha256": "8588b6ffb897ccff46c583e58ef50500b2511eee41949b21e8afa5439712c2c7"
+  },
+  {
+   "program": "diffutils (Debian)",
+   "version": "1:3.10-4",
+   "path": "debian/diffutils/diffutils_3.10.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/c16a9cf107ad1f0f791b6d00852dc5e961c1c451",
+   "size": 1624240,
+   "sha1": "c16a9cf107ad1f0f791b6d00852dc5e961c1c451",
+   "sha256": "90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e"
+  },
+  {
+   "program": "dpkg (Debian)",
+   "version": "1.22.22",
+   "path": "debian/dpkg/dpkg_1.22.22.tar.xz",
+   "url": "https://snapshot.debian.org/file/3f562f6937e1df756e7275a303914f0efaa3c377",
+   "size": 5746724,
+   "sha1": "3f562f6937e1df756e7275a303914f0efaa3c377",
+   "sha256": "d5ea9f132deec8030b50ab2a02ade2b49f0c7a195805a302c8301156fe833a57"
+  },
+  {
+   "program": "dpkg (Debian)",
+   "version": "1.22.22",
+   "path": "debian/dpkg/dpkg_1.22.22.dsc",
+   "url": "https://snapshot.debian.org/file/e0dbbfa6400dc9a838176b4e046b7a57ce844c85",
+   "size": 3449,
+   "sha1": "e0dbbfa6400dc9a838176b4e046b7a57ce844c85",
+   "sha256": "fc481d9b87cd4416cd55673cc1fa716b57480a6b23253ac0d87c1abbfad4c964"
+  },
+  {
+   "program": "e2fsprogs (Debian)",
+   "version": "1.47.2-3",
+   "path": "debian/e2fsprogs/e2fsprogs_1.47.2.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/2197a81512f3d463f450a57832798006ca920b8e",
+   "size": 9996725,
+   "sha1": "2197a81512f3d463f450a57832798006ca920b8e",
+   "sha256": "6dcd67ff9d8b13274ba3f088e4318be4f5b71412cd863524423fc49d39a6371f"
+  },
+  {
+   "program": "e2fsprogs (Debian)",
+   "version": "1.47.2-3",
+   "path": "debian/e2fsprogs/e2fsprogs_1.47.2-3.dsc",
+   "url": "https://snapshot.debian.org/file/28a1166f329eebcacd6efea5d08b84543e01ec43",
+   "size": 3035,
+   "sha1": "28a1166f329eebcacd6efea5d08b84543e01ec43",
+   "sha256": "860abb653ecbe01a11bb7e41c9e09a45e83847bffa585f7a3d3c0f9401c9d4bb"
+  },
+  {
+   "program": "e2fsprogs (Debian)",
+   "version": "1.47.2-3",
+   "path": "debian/e2fsprogs/e2fsprogs_1.47.2-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/34d330605a1b0863f8b67d1cc4abcdbf626cf735",
+   "size": 103684,
+   "sha1": "34d330605a1b0863f8b67d1cc4abcdbf626cf735",
+   "sha256": "5517aae5ce5196e49fa314492f0639ad7a1692c9521d703b6c81acff77a1564e"
+  },
+  {
+   "program": "e2fsprogs (Debian)",
+   "version": "1.47.2-3",
+   "path": "debian/e2fsprogs/e2fsprogs_1.47.2.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/735a4878a0e81c275808fe373a7ec67c8b7b5d99",
+   "size": 488,
+   "sha1": "735a4878a0e81c275808fe373a7ec67c8b7b5d99",
+   "sha256": "2063f62a198dd3df21f789c990c2cf9b4a5de24ed55f0b78d86e97e98daffc9d"
+  },
+  {
+   "program": "elfutils (Debian)",
+   "version": "0.192-4",
+   "path": "debian/elfutils/elfutils_0.192.orig.tar.bz2",
+   "url": "https://snapshot.debian.org/file/2dbae5652dcf5927213df0058969a62070dfa56e",
+   "size": 11913897,
+   "sha1": "2dbae5652dcf5927213df0058969a62070dfa56e",
+   "sha256": "616099beae24aba11f9b63d86ca6cc8d566d968b802391334c91df54eab416b4"
+  },
+  {
+   "program": "elfutils (Debian)",
+   "version": "0.192-4",
+   "path": "debian/elfutils/elfutils_0.192-4.dsc",
+   "url": "https://snapshot.debian.org/file/52c01702f03ae4a5e207b338be831db057cfd7db",
+   "size": 3314,
+   "sha1": "52c01702f03ae4a5e207b338be831db057cfd7db",
+   "sha256": "37d101658c45a25afc15d2053a1378df2381dadbb368e262ede2cea79241779f"
+  },
+  {
+   "program": "elfutils (Debian)",
+   "version": "0.192-4",
+   "path": "debian/elfutils/elfutils_0.192-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b0c95d63277375c413197c988829bf9477aa353d",
+   "size": 44456,
+   "sha1": "b0c95d63277375c413197c988829bf9477aa353d",
+   "sha256": "a18efee3ae99ea25e10a0b8c4b731a28dee685361ae89ea8136e9065c86c8942"
+  },
+  {
+   "program": "expat (Debian)",
+   "version": "2.9.0-1~deb13u1",
+   "path": "debian/expat/expat_2.9.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/757c277106dfab05e1ad895d31ed63c82b438c04",
+   "size": 8488503,
+   "sha1": "757c277106dfab05e1ad895d31ed63c82b438c04",
+   "sha256": "6e8ce7b52ebbaa423c59becc7cf1e6875c42e49228c062ac8123c10e700cec27"
+  },
+  {
+   "program": "expat (Debian)",
+   "version": "2.9.0-1~deb13u1",
+   "path": "debian/expat/expat_2.9.0-1~deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/941b0a4b27d13c82ba355981912b42236503bfd0",
+   "size": 2157,
+   "sha1": "941b0a4b27d13c82ba355981912b42236503bfd0",
+   "sha256": "09fe168e2186a2672e077d9fda02287b51fa08f73914fcc425b3307b503df8ff"
+  },
+  {
+   "program": "expat (Debian)",
+   "version": "2.9.0-1~deb13u1",
+   "path": "debian/expat/expat_2.9.0-1~deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b7fc0d435cc0ca3f0ab63ccd687848e4f6ebcf77",
+   "size": 14348,
+   "sha1": "b7fc0d435cc0ca3f0ab63ccd687848e4f6ebcf77",
+   "sha256": "0c1575a3dc3d039f9e6751821efcdfd5246e04c6af4939defa01226d94541fba"
+  },
+  {
+   "program": "findutils (Debian)",
+   "version": "4.10.0-3",
+   "path": "debian/findutils/findutils_4.10.0-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/7adc5849ee272795be86d66a1eda10e8f37a6bf5",
+   "size": 33364,
+   "sha1": "7adc5849ee272795be86d66a1eda10e8f37a6bf5",
+   "sha256": "7d19668508523a6fcfb7731f5646305a8b1a00a3105ee3f0a5f167adf93a8a46"
+  },
+  {
+   "program": "findutils (Debian)",
+   "version": "4.10.0-3",
+   "path": "debian/findutils/findutils_4.10.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/aa0646445da9aba2ab7823d7298f3a9a40a6b6ad",
+   "size": 2240712,
+   "sha1": "aa0646445da9aba2ab7823d7298f3a9a40a6b6ad",
+   "sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5"
+  },
+  {
+   "program": "findutils (Debian)",
+   "version": "4.10.0-3",
+   "path": "debian/findutils/findutils_4.10.0-3.dsc",
+   "url": "https://snapshot.debian.org/file/c2274f0252eda9175f71c9233e9fef87be421678",
+   "size": 2291,
+   "sha1": "c2274f0252eda9175f71c9233e9fef87be421678",
+   "sha256": "fa6b67056d9e5b4d8edbfc8ab95ac15ac769b140284426973f6a1ef07a4594ec"
+  },
+  {
+   "program": "findutils (Debian)",
+   "version": "4.10.0-3",
+   "path": "debian/findutils/findutils_4.10.0.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/f0dfd4608b3c2215868b3f0ac9a32ea97151db2e",
+   "size": 488,
+   "sha1": "f0dfd4608b3c2215868b3f0ac9a32ea97151db2e",
+   "sha256": "7f53670eea6bd114e014571221eb652855c1129a3ed99f2a9257c2a313cc216f"
+  },
+  {
+   "program": "fontconfig (Debian)",
+   "version": "2.15.0-2.3",
+   "path": "debian/fontconfig/fontconfig_2.15.0-2.3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/4f1ffd89cebe8528d946bb66fe0584a66f7a6484",
+   "size": 59516,
+   "sha1": "4f1ffd89cebe8528d946bb66fe0584a66f7a6484",
+   "sha256": "af8e98e3801427f8957f86dc18303fcfbae329c0fab5bc06b5d5a0d26a53295f"
+  },
+  {
+   "program": "fontconfig (Debian)",
+   "version": "2.15.0-2.3",
+   "path": "debian/fontconfig/fontconfig_2.15.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/b6137ee5d542c0fe5c96a7724884f2e8e212d275",
+   "size": 1447820,
+   "sha1": "b6137ee5d542c0fe5c96a7724884f2e8e212d275",
+   "sha256": "63a0658d0e06e0fa886106452b58ef04f21f58202ea02a94c39de0d3335d7c0e"
+  },
+  {
+   "program": "fontconfig (Debian)",
+   "version": "2.15.0-2.3",
+   "path": "debian/fontconfig/fontconfig_2.15.0-2.3.dsc",
+   "url": "https://snapshot.debian.org/file/e741d1353a2f56a0c4d344074588a9a7f3f23bc9",
+   "size": 2673,
+   "sha1": "e741d1353a2f56a0c4d344074588a9a7f3f23bc9",
+   "sha256": "d5c3b910e470fdd00048813863f2e25e330c61b5cb3c795edf30cb3c52a657d0"
+  },
+  {
+   "program": "fonts-dejavu (Debian)",
+   "version": "2.37-8",
+   "path": "debian/fonts-dejavu/fonts-dejavu_2.37-8.dsc",
+   "url": "https://snapshot.debian.org/file/3a8c98e6d5de3732cb4ba26f0ae32c2c962aa280",
+   "size": 2156,
+   "sha1": "3a8c98e6d5de3732cb4ba26f0ae32c2c962aa280",
+   "sha256": "219f7f8fba98827caaa296520730171ec230d3090ed8b6d663edb66839b48847"
+  },
+  {
+   "program": "fonts-dejavu (Debian)",
+   "version": "2.37-8",
+   "path": "debian/fonts-dejavu/fonts-dejavu_2.37-8.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/cef5e0bc5ac04d8ad59fafe7b046de6b43ca212f",
+   "size": 13176,
+   "sha1": "cef5e0bc5ac04d8ad59fafe7b046de6b43ca212f",
+   "sha256": "2401402245dec8a59fc5f0f8eff76d203a38440797f7f223e1d044e07c2d41fb"
+  },
+  {
+   "program": "fonts-dejavu (Debian)",
+   "version": "2.37-8",
+   "path": "debian/fonts-dejavu/fonts-dejavu_2.37.orig.tar.bz2",
+   "url": "https://snapshot.debian.org/file/e707f64cf2e4881a12572b8c09eec4aec08946f7",
+   "size": 12050109,
+   "sha1": "e707f64cf2e4881a12572b8c09eec4aec08946f7",
+   "sha256": "4b21c5203f792343d5e90ab1cb0cf07e99887218abe3d83cd9a98cea9085e799"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz",
+   "url": "https://snapshot.debian.org/file/13772801af6b9341a20300ed89f36157f2506376",
+   "size": 342404,
+   "sha1": "13772801af6b9341a20300ed89f36157f2506376",
+   "sha256": "8775e5ffded1a885ba2ccb3ea0e82c73306a03b764080c3e4c79da15b5c9a28a"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/23ef17897819135ac8f6f99f57702ae7cd24c9a4",
+   "size": 833,
+   "sha1": "23ef17897819135ac8f6f99f57702ae7cd24c9a4",
+   "sha256": "931bfa17e59c0ec7db391160f43977e0907f36ea3c39d7e6063731cd4612dd51"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg-1+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/3bc5cd94b3515251b5d3d0874b132e509799ae09",
+   "size": 44488,
+   "sha1": "3bc5cd94b3515251b5d3d0874b132e509799ae09",
+   "sha256": "e7a07cad1b9c803457ec310bc87132429f52171c89f9126c09eb62e203c8c84b"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/66e7e402e4f262f2dbb7577734717c98cfbeb59c",
+   "size": 2201416,
+   "sha1": "66e7e402e4f262f2dbb7577734717c98cfbeb59c",
+   "sha256": "686ec73cbf6783b245dd068a09ce807b729ac0f8a46dd70f7867923c32fdf4de"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/75a45eb7bd6ee570366654ecb14327f7e948e6ce",
+   "size": 833,
+   "sha1": "75a45eb7bd6ee570366654ecb14327f7e948e6ce",
+   "sha256": "65c66aec6244d247540430b21d3e80b677f1361906347a5be7fad371d46655da"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz",
+   "url": "https://snapshot.debian.org/file/7e1c8bc2bba9425864c861438fce76db76fe33c2",
+   "size": 2173852,
+   "sha1": "7e1c8bc2bba9425864c861438fce76db76fe33c2",
+   "sha256": "b7b66149bea769e226fd3d6d1eee6160e5b6beb4249b088071434fbe85fd1070"
+  },
+  {
+   "program": "freetype (Debian)",
+   "version": "2.13.3+dfsg-1+deb13u1",
+   "path": "debian/freetype/freetype_2.13.3+dfsg-1+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/be349bca142e7e763247ee753b301d872306840b",
+   "size": 3691,
+   "sha1": "be349bca142e7e763247ee753b301d872306840b",
+   "sha256": "8aa6e936f4b8ce5b1ac530d3c1bc7c5c36e6432ef81385c29ce649a3ed79e8cd"
+  },
+  {
+   "program": "gcc-14 (Debian)",
+   "version": "14.2.0-19",
+   "path": "debian/gcc-14/gcc-14_14.2.0-19.dsc",
+   "url": "https://snapshot.debian.org/file/065b6e84c53e405389c312739057e1a42e41b44c",
+   "size": 47347,
+   "sha1": "065b6e84c53e405389c312739057e1a42e41b44c",
+   "sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847"
+  },
+  {
+   "program": "gcc-14 (Debian)",
+   "version": "14.2.0-19",
+   "path": "debian/gcc-14/gcc-14_14.2.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/40f4fae7a993865facd67321c28b95ef19aa7ab1",
+   "size": 94299633,
+   "sha1": "40f4fae7a993865facd67321c28b95ef19aa7ab1",
+   "sha256": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29"
+  },
+  {
+   "program": "gcc-14 (Debian)",
+   "version": "14.2.0-19",
+   "path": "debian/gcc-14/gcc-14_14.2.0-19.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/47c1fc8b2b6a5643058a6d903ba5734cae7c03b7",
+   "size": 2577016,
+   "sha1": "47c1fc8b2b6a5643058a6d903ba5734cae7c03b7",
+   "sha256": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781"
+  },
+  {
+   "program": "glibc (Debian)",
+   "version": "2.41-12+deb13u4",
+   "path": "debian/glibc/glibc_2.41-12+deb13u4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/57751ec678751a3cf5bf3badb54f6ab6b9760eea",
+   "size": 499524,
+   "sha1": "57751ec678751a3cf5bf3badb54f6ab6b9760eea",
+   "sha256": "dda4153511bfd543502d18e5bc9323110996fe9c531f14ae3fad6eb17f027c7d"
+  },
+  {
+   "program": "glibc (Debian)",
+   "version": "2.41-12+deb13u4",
+   "path": "debian/glibc/glibc_2.41.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/ecf54de179ba3fb468949af843c8270979e53cc8",
+   "size": 20323540,
+   "sha1": "ecf54de179ba3fb468949af843c8270979e53cc8",
+   "sha256": "f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998"
+  },
+  {
+   "program": "glibc (Debian)",
+   "version": "2.41-12+deb13u4",
+   "path": "debian/glibc/glibc_2.41-12+deb13u4.dsc",
+   "url": "https://snapshot.debian.org/file/f291d4082eef7e094241a1a87585f275cf336149",
+   "size": 7576,
+   "sha1": "f291d4082eef7e094241a1a87585f275cf336149",
+   "sha256": "0915324aa646bb99abfaa9aa6ecb734b30babd28454a3e51f3152912370fbd3e"
+  },
+  {
+   "program": "gmp (Debian)",
+   "version": "2:6.3.0+dfsg-3",
+   "path": "debian/gmp/gmp_6.3.0+dfsg.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/72323f8cf07aa5d338aff92ef42eea622569ed2c",
+   "size": 1870556,
+   "sha1": "72323f8cf07aa5d338aff92ef42eea622569ed2c",
+   "sha256": "bd2966e6d277f79328e894a5a9f3ba3fbf2ed2be81def5f48623e30c23fb1572"
+  },
+  {
+   "program": "gmp (Debian)",
+   "version": "2:6.3.0+dfsg-3",
+   "path": "debian/gmp/gmp_6.3.0+dfsg-3.dsc",
+   "url": "https://snapshot.debian.org/file/89d865c92f775ca7c7affc74388c204365268ac2",
+   "size": 2251,
+   "sha1": "89d865c92f775ca7c7affc74388c204365268ac2",
+   "sha256": "f7b64af28f52b7346bb8581e01d3c19daf769639345f234f8ae1e29c42171443"
+  },
+  {
+   "program": "gmp (Debian)",
+   "version": "2:6.3.0+dfsg-3",
+   "path": "debian/gmp/gmp_6.3.0+dfsg-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/917f804f224e3b64179f8672905a6517cdc38e4d",
+   "size": 19912,
+   "sha1": "917f804f224e3b64179f8672905a6517cdc38e4d",
+   "sha256": "1d890bbe25dd649d2ddba1926483176520e50f22115a00566f250b613b8c20ad"
+  },
+  {
+   "program": "gnutls28 (Debian)",
+   "version": "3.8.9-3+deb13u4",
+   "path": "debian/gnutls28/gnutls28_3.8.9.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/2d96a7aa8a204014dc40b14030b9120edad27174",
+   "size": 833,
+   "sha1": "2d96a7aa8a204014dc40b14030b9120edad27174",
+   "sha256": "7631d47762865d4ef494492cca794cf0fe6a8be892a4aa02f362ae29006d3054"
+  },
+  {
+   "program": "gnutls28 (Debian)",
+   "version": "3.8.9-3+deb13u4",
+   "path": "debian/gnutls28/gnutls28_3.8.9.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/4bacfbfcba06b67e91bbd3535c275b04ef89a61f",
+   "size": 6847364,
+   "sha1": "4bacfbfcba06b67e91bbd3535c275b04ef89a61f",
+   "sha256": "69e113d802d1670c4d5ac1b99040b1f2d5c7c05daec5003813c049b5184820ed"
+  },
+  {
+   "program": "gnutls28 (Debian)",
+   "version": "3.8.9-3+deb13u4",
+   "path": "debian/gnutls28/gnutls28_3.8.9-3+deb13u4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/64963c11663d6384123657509dbaa0556e6122c7",
+   "size": 140880,
+   "sha1": "64963c11663d6384123657509dbaa0556e6122c7",
+   "sha256": "f0b9c7d182072f0bbdb281304686aa6e2bfd343dadefa432ec4dab4893e9841f"
+  },
+  {
+   "program": "gnutls28 (Debian)",
+   "version": "3.8.9-3+deb13u4",
+   "path": "debian/gnutls28/gnutls28_3.8.9-3+deb13u4.dsc",
+   "url": "https://snapshot.debian.org/file/d951d114b353d17ccd1a10cd7eb950d63582e11c",
+   "size": 3271,
+   "sha1": "d951d114b353d17ccd1a10cd7eb950d63582e11c",
+   "sha256": "f1153e91212bdf60acf66cb62713ad4ed577f2e85f578a04df31a5619624c1e1"
+  },
+  {
+   "program": "grep (Debian)",
+   "version": "3.11-4",
+   "path": "debian/grep/grep_3.11-4.dsc",
+   "url": "https://snapshot.debian.org/file/11e1b405ff336ae264c25f1ee8aed46031f91e11",
+   "size": 1642,
+   "sha1": "11e1b405ff336ae264c25f1ee8aed46031f91e11",
+   "sha256": "dd6f8eb933bc05446e483f7792c8bf0a1aba9d498e65c6ccafe64e9bf27ac054"
+  },
+  {
+   "program": "grep (Debian)",
+   "version": "3.11-4",
+   "path": "debian/grep/grep_3.11-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/3686e9c246f03108dad1379f3e1d666fbd065d91",
+   "size": 20468,
+   "sha1": "3686e9c246f03108dad1379f3e1d666fbd065d91",
+   "sha256": "f10394b7589c58ca7de4b580692b1b59431f898cb2068e86222c174e093fdf49"
+  },
+  {
+   "program": "grep (Debian)",
+   "version": "3.11-4",
+   "path": "debian/grep/grep_3.11.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/55d07b1247899b99e5b6cb956b0720491c235f32",
+   "size": 833,
+   "sha1": "55d07b1247899b99e5b6cb956b0720491c235f32",
+   "sha256": "89ec23ffd59b68822732dc8204fc89883c3af30a90ae390feb94346d9d09a589"
+  },
+  {
+   "program": "grep (Debian)",
+   "version": "3.11-4",
+   "path": "debian/grep/grep_3.11.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/955146a0a4887eca33606e391481bbef37055b86",
+   "size": 1703776,
+   "sha1": "955146a0a4887eca33606e391481bbef37055b86",
+   "sha256": "1db2aedde89d0dea42b16d9528f894c8d15dae4e190b59aecc78f5a951276eab"
+  },
+  {
+   "program": "gzip (Debian)",
+   "version": "1.13-1+deb13u1",
+   "path": "debian/gzip/gzip_1.13-1+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/8a722d74425395decd1588fb5b79a2ca97d5e549",
+   "size": 21364,
+   "sha1": "8a722d74425395decd1588fb5b79a2ca97d5e549",
+   "sha256": "ffc69d13290009f42dbb4d10a34839350eff3fdaf4be1fda03d10b238ba2f77d"
+  },
+  {
+   "program": "gzip (Debian)",
+   "version": "1.13-1+deb13u1",
+   "path": "debian/gzip/gzip_1.13.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/a793e107a54769576adc16703f97c39ee7afdd4e",
+   "size": 838248,
+   "sha1": "a793e107a54769576adc16703f97c39ee7afdd4e",
+   "sha256": "7454eb6935db17c6655576c2e1b0fabefd38b4d0936e0f87f48cd062ce91a057"
+  },
+  {
+   "program": "gzip (Debian)",
+   "version": "1.13-1+deb13u1",
+   "path": "debian/gzip/gzip_1.13-1+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/da29a1d6cbffd22cf19ba0acb51355aedae2c985",
+   "size": 1708,
+   "sha1": "da29a1d6cbffd22cf19ba0acb51355aedae2c985",
+   "sha256": "0c25763da4f7242fbe7e9185b69bcb3f986011b04446b66a84c52bbdf731d308"
+  },
+  {
+   "program": "hostname (Debian)",
+   "version": "3.25",
+   "path": "debian/hostname/hostname_3.25.tar.xz",
+   "url": "https://snapshot.debian.org/file/5c3ce185949d8440dda78a4639819802480c693d",
+   "size": 12804,
+   "sha1": "5c3ce185949d8440dda78a4639819802480c693d",
+   "sha256": "5bb5d1be011158090157c9e7587ae5606c262a5020ecdc5caac6686b9910592e"
+  },
+  {
+   "program": "hostname (Debian)",
+   "version": "3.25",
+   "path": "debian/hostname/hostname_3.25.dsc",
+   "url": "https://snapshot.debian.org/file/bdc52533af77ed664f9f91ecb72e786e4ff90251",
+   "size": 1519,
+   "sha1": "bdc52533af77ed664f9f91ecb72e786e4ff90251",
+   "sha256": "80aadf116c3423044be69a4cef8ba2766f412bd4d46a500aacb61f303c19c4ef"
+  },
+  {
+   "program": "htop (Debian)",
+   "version": "3.4.1-5",
+   "path": "debian/htop/htop_3.4.1-5.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/1865ea87101d58d494a7588dc997b9a10f3ca4b8",
+   "size": 13556,
+   "sha1": "1865ea87101d58d494a7588dc997b9a10f3ca4b8",
+   "sha256": "05a272d1bbba42d0d9d15e9cfa303fdcd8ff72e4e0fc1c68138bd847e5bbc278"
+  },
+  {
+   "program": "htop (Debian)",
+   "version": "3.4.1-5",
+   "path": "debian/htop/htop_3.4.1-5.dsc",
+   "url": "https://snapshot.debian.org/file/26ac5957da3900c45172b4a0e31508f6ad53a0f2",
+   "size": 2140,
+   "sha1": "26ac5957da3900c45172b4a0e31508f6ad53a0f2",
+   "sha256": "02fea46afce92613d9951b47ae22edfc6eb9e09698ff4a846028061c23118619"
+  },
+  {
+   "program": "htop (Debian)",
+   "version": "3.4.1-5",
+   "path": "debian/htop/htop_3.4.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/9fdbcd25712332a39529193243c8f1ead67c7656",
+   "size": 427538,
+   "sha1": "9fdbcd25712332a39529193243c8f1ead67c7656",
+   "sha256": "af9ec878f831b7c27d33e775c668ec79d569aa781861c995a0fbadc1bdb666cf"
+  },
+  {
+   "program": "init-system-helpers (Debian)",
+   "version": "1.69~deb13u1",
+   "path": "debian/init-system-helpers/init-system-helpers_1.69~deb13u1.tar.xz",
+   "url": "https://snapshot.debian.org/file/a9f896dadb2cb3ac8fb63ceaf22a7908f3611d60",
+   "size": 45852,
+   "sha1": "a9f896dadb2cb3ac8fb63ceaf22a7908f3611d60",
+   "sha256": "bbd65c63420b6335b91cbf5daad9a70632a087657eb9078ea000f0a16c2d83da"
+  },
+  {
+   "program": "init-system-helpers (Debian)",
+   "version": "1.69~deb13u1",
+   "path": "debian/init-system-helpers/init-system-helpers_1.69~deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/b79c1fca08ca8c538a5967b46f9af5fd767308ae",
+   "size": 2266,
+   "sha1": "b79c1fca08ca8c538a5967b46f9af5fd767308ae",
+   "sha256": "873082d72727267b6207e38df47e3002aeb0ed554f876db17c7bbfeb26174ee6"
+  },
+  {
+   "program": "insserv (Debian)",
+   "version": "1.26.0-1",
+   "path": "debian/insserv/insserv_1.26.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/43786abb76a51f6c2c878fc5344dc7d96682887e",
+   "size": 76827,
+   "sha1": "43786abb76a51f6c2c878fc5344dc7d96682887e",
+   "sha256": "660a352b0d9bd65b648e6e622e6892f2174a510744a1b65a1e804553315a1abc"
+  },
+  {
+   "program": "insserv (Debian)",
+   "version": "1.26.0-1",
+   "path": "debian/insserv/insserv_1.26.0-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/c0221953306cf2973b0334f4071ab09f4df67da4",
+   "size": 36264,
+   "sha1": "c0221953306cf2973b0334f4071ab09f4df67da4",
+   "sha256": "304750201c25e95fa2291112fb732ee535ff5ee109e63c244524ed609fdbdcae"
+  },
+  {
+   "program": "insserv (Debian)",
+   "version": "1.26.0-1",
+   "path": "debian/insserv/insserv_1.26.0-1.dsc",
+   "url": "https://snapshot.debian.org/file/c254f30c6daed13fbe60cb65ac62ac702a32e8f1",
+   "size": 1957,
+   "sha1": "c254f30c6daed13fbe60cb65ac62ac702a32e8f1",
+   "sha256": "7213ebc33a1975f98a0f4bb6b11fde0ec1b91643520f3233d00f40895b3e0c0e"
+  },
+  {
+   "program": "iproute2 (Debian)",
+   "version": "6.15.0-1",
+   "path": "debian/iproute2/iproute2_6.15.0-1.dsc",
+   "url": "https://snapshot.debian.org/file/0920d40c5aa69058162996adece07099462d057b",
+   "size": 2348,
+   "sha1": "0920d40c5aa69058162996adece07099462d057b",
+   "sha256": "2558690474d6cdda5e2c4022b520935623ddd41fbf8e936315e3f4314f6f21dd"
+  },
+  {
+   "program": "iproute2 (Debian)",
+   "version": "6.15.0-1",
+   "path": "debian/iproute2/iproute2_6.15.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/5f0d837dbbc803bfd3658e87e504875c0d819d74",
+   "size": 930908,
+   "sha1": "5f0d837dbbc803bfd3658e87e504875c0d819d74",
+   "sha256": "8041854a882583ad5263466736c9c8c68c74b1a35754ab770d23343f947528fb"
+  },
+  {
+   "program": "iproute2 (Debian)",
+   "version": "6.15.0-1",
+   "path": "debian/iproute2/iproute2_6.15.0-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/ba763dbc01baae890a2484938ab3e14f59b60945",
+   "size": 39920,
+   "sha1": "ba763dbc01baae890a2484938ab3e14f59b60945",
+   "sha256": "780375193dffeb85f310a918b806f2f4e480f76b815a1f0f1eac5d0488ea1a8f"
+  },
+  {
+   "program": "iptables (Debian)",
+   "version": "1.8.11-2",
+   "path": "debian/iptables/iptables_1.8.11-2.dsc",
+   "url": "https://snapshot.debian.org/file/787ea9cf7660819f68142a53f5202c929bea0a87",
+   "size": 2934,
+   "sha1": "787ea9cf7660819f68142a53f5202c929bea0a87",
+   "sha256": "c58e202f7a61a8a86aec499cacc443fb1ff4cdfa781a1c3641616e38f3e1f32c"
+  },
+  {
+   "program": "iptables (Debian)",
+   "version": "1.8.11-2",
+   "path": "debian/iptables/iptables_1.8.11.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/b629ad93f19427d6db41508eb4cec9cd4189796c",
+   "size": 833,
+   "sha1": "b629ad93f19427d6db41508eb4cec9cd4189796c",
+   "sha256": "bb1775b8a1b978ef96c0bde2e597d9f375848b38bc25143a91357e61e5d19144"
+  },
+  {
+   "program": "iptables (Debian)",
+   "version": "1.8.11-2",
+   "path": "debian/iptables/iptables_1.8.11-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/d00035c6bf18fc86ff15f5026a6fa5408106c0d2",
+   "size": 29888,
+   "sha1": "d00035c6bf18fc86ff15f5026a6fa5408106c0d2",
+   "sha256": "59f5d10a7f95c4da660499bce38332f6d369a58863458b5fd1fb03ae1a801694"
+  },
+  {
+   "program": "iptables (Debian)",
+   "version": "1.8.11-2",
+   "path": "debian/iptables/iptables_1.8.11.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/e5b10a1a4ebc850631d93236ae88cac207e1d7f8",
+   "size": 649284,
+   "sha1": "e5b10a1a4ebc850631d93236ae88cac207e1d7f8",
+   "sha256": "d87303d55ef8c92bcad4dd3f978b26d272013642b029425775f5bad1009fe7b2"
+  },
+  {
+   "program": "jemalloc (Debian)",
+   "version": "5.3.0-3",
+   "path": "debian/jemalloc/jemalloc_5.3.0.orig.tar.bz2",
+   "url": "https://snapshot.debian.org/file/1c8f2d0dfbf39fa8cd86363bf3314351ab21f8d4",
+   "size": 736023,
+   "sha1": "1c8f2d0dfbf39fa8cd86363bf3314351ab21f8d4",
+   "sha256": "2db82d1e7119df3e71b7640219b6dfe84789bc0537983c3b7ac4f7189aecfeaa"
+  },
+  {
+   "program": "jemalloc (Debian)",
+   "version": "5.3.0-3",
+   "path": "debian/jemalloc/jemalloc_5.3.0-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/2125db934f44cdbd0cd46a20189093d50b2c7e6c",
+   "size": 16064,
+   "sha1": "2125db934f44cdbd0cd46a20189093d50b2c7e6c",
+   "sha256": "9c71e65b798052e412478b2dce84226c95414f87bd15ed229d7f50cb531f1095"
+  },
+  {
+   "program": "jemalloc (Debian)",
+   "version": "5.3.0-3",
+   "path": "debian/jemalloc/jemalloc_5.3.0-3.dsc",
+   "url": "https://snapshot.debian.org/file/8088e723ba63e1fe2f82b0957bb91a1dcd9c4eb8",
+   "size": 2030,
+   "sha1": "8088e723ba63e1fe2f82b0957bb91a1dcd9c4eb8",
+   "sha256": "e83aab73c22240f9600c1265fd3120649f2da95fc8196c8f5c254355aafad183"
+  },
+  {
+   "program": "keyutils (Debian)",
+   "version": "1.6.3-6",
+   "path": "debian/keyutils/keyutils_1.6.3-6.dsc",
+   "url": "https://snapshot.debian.org/file/454956ba1efae8fc78ae0e38e2aaa6c1e1f91fe6",
+   "size": 2100,
+   "sha1": "454956ba1efae8fc78ae0e38e2aaa6c1e1f91fe6",
+   "sha256": "e63869474c390d5d5bdee8492f7b2f4d6034ff10d8190da18593620c0f35fbf8"
+  },
+  {
+   "program": "keyutils (Debian)",
+   "version": "1.6.3-6",
+   "path": "debian/keyutils/keyutils_1.6.3-6.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/707251ca69ad0449a57eef177fe3e9c5010640be",
+   "size": 16588,
+   "sha1": "707251ca69ad0449a57eef177fe3e9c5010640be",
+   "sha256": "6fc3c1217b8e92df9dff73e4919c45dff4ada5fd414ab57329af487f4476466a"
+  },
+  {
+   "program": "keyutils (Debian)",
+   "version": "1.6.3-6",
+   "path": "debian/keyutils/keyutils_1.6.3.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/7e5112d68eef5677e474d062282a0e1d1f19904c",
+   "size": 137022,
+   "sha1": "7e5112d68eef5677e474d062282a0e1d1f19904c",
+   "sha256": "a61d5706136ae4c05bd48f86186bcfdbd88dd8bd5107e3e195c924cfc1b39bb4"
+  },
+  {
+   "program": "krb5 (Debian)",
+   "version": "1.21.3-5+deb13u1",
+   "path": "debian/krb5/krb5_1.21.3.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/3e383bbe88cbed56bdad4ba655c40abf0e961cf7",
+   "size": 9136145,
+   "sha1": "3e383bbe88cbed56bdad4ba655c40abf0e961cf7",
+   "sha256": "b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35"
+  },
+  {
+   "program": "krb5 (Debian)",
+   "version": "1.21.3-5+deb13u1",
+   "path": "debian/krb5/krb5_1.21.3-5+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/4b809a2645d73d6af8b6e7d8997fec286665916f",
+   "size": 4189,
+   "sha1": "4b809a2645d73d6af8b6e7d8997fec286665916f",
+   "sha256": "d17d2840bc97fea2c2375245569ca67838a2b557ee083c6cbe42b129a317212c"
+  },
+  {
+   "program": "krb5 (Debian)",
+   "version": "1.21.3-5+deb13u1",
+   "path": "debian/krb5/krb5_1.21.3.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/bba46878ffc67fcd96821cd7b8f451b5b1b2f475",
+   "size": 833,
+   "sha1": "bba46878ffc67fcd96821cd7b8f451b5b1b2f475",
+   "sha256": "85047c935fe949ef2e275885451b168557b923dd13a5aab0ef8fe6acd27b94d7"
+  },
+  {
+   "program": "krb5 (Debian)",
+   "version": "1.21.3-5+deb13u1",
+   "path": "debian/krb5/krb5_1.21.3-5+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/da5ad2ca88f2b585813f8f4bc1fa3fe8163aa1c3",
+   "size": 105252,
+   "sha1": "da5ad2ca88f2b585813f8f4bc1fa3fe8163aa1c3",
+   "sha256": "02b873b239fbe7ddf016dfe44deba4130673f4606c18c93da0622e2bc8500fb4"
+  },
+  {
+   "program": "less (Debian)",
+   "version": "668-1",
+   "path": "debian/less/less_668.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/5158b41ab8b4d4024f9a5547608184a3f579b4cc",
+   "size": 195,
+   "sha1": "5158b41ab8b4d4024f9a5547608184a3f579b4cc",
+   "sha256": "5b24942fb8e4352fc22ddff6ccaa61eb978d590fb3eecd26591f5cca8965ab03"
+  },
+  {
+   "program": "less (Debian)",
+   "version": "668-1",
+   "path": "debian/less/less_668.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/7f4a99fd98bf63ebc11c5bc85c0a0605376614d4",
+   "size": 649770,
+   "sha1": "7f4a99fd98bf63ebc11c5bc85c0a0605376614d4",
+   "sha256": "2819f55564d86d542abbecafd82ff61e819a3eec967faa36cd3e68f1596a44b8"
+  },
+  {
+   "program": "less (Debian)",
+   "version": "668-1",
+   "path": "debian/less/less_668-1.dsc",
+   "url": "https://snapshot.debian.org/file/883e333013a2c52e1940ef087693421bbee5de4f",
+   "size": 1889,
+   "sha1": "883e333013a2c52e1940ef087693421bbee5de4f",
+   "sha256": "84c63a051999d30deab36131d98345d4277105dadfd5d7c63ffea6a631f498f1"
+  },
+  {
+   "program": "less (Debian)",
+   "version": "668-1",
+   "path": "debian/less/less_668-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/ad04273c351c72c28bf59b931c233e58df499bd9",
+   "size": 22332,
+   "sha1": "ad04273c351c72c28bf59b931c233e58df499bd9",
+   "sha256": "83e659f43c11ee8591685744cd71e6b99e8cb430224649ac98557068d881e4ce"
+  },
+  {
+   "program": "libbpf (Debian)",
+   "version": "1.5.0-3",
+   "path": "debian/libbpf/libbpf_1.5.0-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/15b77218f6ee73aef1a27e20b2b8a7fe229ccb93",
+   "size": 9064,
+   "sha1": "15b77218f6ee73aef1a27e20b2b8a7fe229ccb93",
+   "sha256": "b526c99fc75f632540306a958576fe3923890cba95d4999efc458784802da460"
+  },
+  {
+   "program": "libbpf (Debian)",
+   "version": "1.5.0-3",
+   "path": "debian/libbpf/libbpf_1.5.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/234278e464df0862548b260ab62610ec71d0c80d",
+   "size": 1036613,
+   "sha1": "234278e464df0862548b260ab62610ec71d0c80d",
+   "sha256": "53492aff6dd47e4da04ef5e672d753b9743848bdb38e9d90eafbe190b7983c44"
+  },
+  {
+   "program": "libbpf (Debian)",
+   "version": "1.5.0-3",
+   "path": "debian/libbpf/libbpf_1.5.0-3.dsc",
+   "url": "https://snapshot.debian.org/file/e160d2ac7cacc03ed1eb0720404336da247866ce",
+   "size": 1921,
+   "sha1": "e160d2ac7cacc03ed1eb0720404336da247866ce",
+   "sha256": "b8fdd3a9c58a13d13e9da0927062f1237303db3a804207e423ec4335119d3245"
+  },
+  {
+   "program": "libbsd (Debian)",
+   "version": "0.12.2-2",
+   "path": "debian/libbsd/libbsd_0.12.2-2.dsc",
+   "url": "https://snapshot.debian.org/file/a3e0557ef167fd83e16803225c4de6abd69c26bf",
+   "size": 2446,
+   "sha1": "a3e0557ef167fd83e16803225c4de6abd69c26bf",
+   "sha256": "01eb1d0c896096f9038213f5f00376ecfd1c0d1def21b7042f28ae070e4837e3"
+  },
+  {
+   "program": "libbsd (Debian)",
+   "version": "0.12.2-2",
+   "path": "debian/libbsd/libbsd_0.12.2-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/c60b41226e738fc9872fc8a633fd2f501465f954",
+   "size": 18688,
+   "sha1": "c60b41226e738fc9872fc8a633fd2f501465f954",
+   "sha256": "36c878a32c1f190ca2cb474de5c6139990a6c029906493d3566770b1ebd569bf"
+  },
+  {
+   "program": "libbsd (Debian)",
+   "version": "0.12.2-2",
+   "path": "debian/libbsd/libbsd_0.12.2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/c8f49920dec71e8e72f2b19f6c209b440a367d3a",
+   "size": 446032,
+   "sha1": "c8f49920dec71e8e72f2b19f6c209b440a367d3a",
+   "sha256": "b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014"
+  },
+  {
+   "program": "libbsd (Debian)",
+   "version": "0.12.2-2",
+   "path": "debian/libbsd/libbsd_0.12.2.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/e234fc7862bd78065ebf5222f7dcc54ae6b33786",
+   "size": 833,
+   "sha1": "e234fc7862bd78065ebf5222f7dcc54ae6b33786",
+   "sha256": "620dc92f158ebe0a650c0e92214a8121b927276895dc9a1dcaa38f627fa0fcb0"
+  },
+  {
+   "program": "libcap-ng (Debian)",
+   "version": "0.8.5-4",
+   "path": "debian/libcap-ng/libcap-ng_0.8.5.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/37693cccf2a13576c7b642a19f83db298fd1979d",
+   "size": 59265,
+   "sha1": "37693cccf2a13576c7b642a19f83db298fd1979d",
+   "sha256": "e4be07fdd234f10b866433f224d183626003c65634ed0552b02e654a380244c2"
+  },
+  {
+   "program": "libcap-ng (Debian)",
+   "version": "0.8.5-4",
+   "path": "debian/libcap-ng/libcap-ng_0.8.5-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/77af6afc188df68af65da122de5f56a8533f906a",
+   "size": 7816,
+   "sha1": "77af6afc188df68af65da122de5f56a8533f906a",
+   "sha256": "f5d4e7f38bdbca87de77317ce95f973883081370ef257019b484e29e3368a20d"
+  },
+  {
+   "program": "libcap-ng (Debian)",
+   "version": "0.8.5-4",
+   "path": "debian/libcap-ng/libcap-ng_0.8.5-4.dsc",
+   "url": "https://snapshot.debian.org/file/9b8a214e343e0cad71743b2e4e8ce4500c79554f",
+   "size": 1710,
+   "sha1": "9b8a214e343e0cad71743b2e4e8ce4500c79554f",
+   "sha256": "a5745b7d68a11068ae5beddcc7fbc94cd87dd81cb2d7495e7d48610603be3526"
+  },
+  {
+   "program": "libcap2 (Debian)",
+   "version": "1:2.75-10+deb13u1",
+   "path": "debian/libcap2/libcap2_2.75.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/1551cef1dd86c56a41c6e5793a79d7a7a9c648fb",
+   "size": 197868,
+   "sha1": "1551cef1dd86c56a41c6e5793a79d7a7a9c648fb",
+   "sha256": "de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632"
+  },
+  {
+   "program": "libcap2 (Debian)",
+   "version": "1:2.75-10+deb13u1",
+   "path": "debian/libcap2/libcap2_2.75-10+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/6295bbcaf6a5ffad653da306d98370d1e8966ecb",
+   "size": 24628,
+   "sha1": "6295bbcaf6a5ffad653da306d98370d1e8966ecb",
+   "sha256": "d375de2f743f112835fc0eef2a9c305c1109371954cf53e109b7f046fe58c1bc"
+  },
+  {
+   "program": "libcap2 (Debian)",
+   "version": "1:2.75-10+deb13u1",
+   "path": "debian/libcap2/libcap2_2.75-10+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/c8c3bd695ab0cac34ea0ac0c395fa0777dec1105",
+   "size": 2714,
+   "sha1": "c8c3bd695ab0cac34ea0ac0c395fa0777dec1105",
+   "sha256": "cb6af220de216655ec55bb1f5abf3fa8f03e82c9956f120b313056e895c02ea6"
+  },
+  {
+   "program": "libcap2 (Debian)",
+   "version": "1:2.75-10+deb13u1",
+   "path": "debian/libcap2/libcap2_2.75.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/fe47ee3715175c88a5261a6f6275ea6eddf426dd",
+   "size": 833,
+   "sha1": "fe47ee3715175c88a5261a6f6275ea6eddf426dd",
+   "sha256": "c71b593e7c3160fd7f406641074d93462bbc4906c9243937a0e232f42d5c54d2"
+  },
+  {
+   "program": "libevent (Debian)",
+   "version": "2.1.13-stable-1~deb13u1",
+   "path": "debian/libevent/libevent_2.1.13-stable.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/05287be3916f3a89e76a1eb723fbe3636cd2c87a",
+   "size": 833,
+   "sha1": "05287be3916f3a89e76a1eb723fbe3636cd2c87a",
+   "sha256": "d875a6a702adbd0bb28e99e0add5cd9558514d4167068374a3d1676fa9fb31e0"
+  },
+  {
+   "program": "libevent (Debian)",
+   "version": "2.1.13-stable-1~deb13u1",
+   "path": "debian/libevent/libevent_2.1.13-stable-1~deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/5adfe718e66d8de8898f1479045e13764d21c001",
+   "size": 18148,
+   "sha1": "5adfe718e66d8de8898f1479045e13764d21c001",
+   "sha256": "4fe2cae89d3596fb50381f68d1add2ca371f187b6f15c381e16e36e0f89b6102"
+  },
+  {
+   "program": "libevent (Debian)",
+   "version": "2.1.13-stable-1~deb13u1",
+   "path": "debian/libevent/libevent_2.1.13-stable-1~deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/98ef582410ee3735fb8da955770bc1a9dc8ee903",
+   "size": 2366,
+   "sha1": "98ef582410ee3735fb8da955770bc1a9dc8ee903",
+   "sha256": "3b463c05c4c3a59bffadb1aebbede846b182a96ecaf0f25a0d248e69315c17bc"
+  },
+  {
+   "program": "libevent (Debian)",
+   "version": "2.1.13-stable-1~deb13u1",
+   "path": "debian/libevent/libevent_2.1.13-stable.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/ac35a228380d7a087727b53c4f18f5491097455e",
+   "size": 1126525,
+   "sha1": "ac35a228380d7a087727b53c4f18f5491097455e",
+   "sha256": "f7e9383b8c0baa81b687e5b5eecc01beefaf1b19b64151d95ed61647fe7a315c"
+  },
+  {
+   "program": "libffi (Debian)",
+   "version": "3.4.8-2",
+   "path": "debian/libffi/libffi_3.4.8-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/54456977d926d71d84081ef0aa9c8953179de8a9",
+   "size": 11220,
+   "sha1": "54456977d926d71d84081ef0aa9c8953179de8a9",
+   "sha256": "f23ac79a19895ebb6bbb539263d0d945ebc2d3e91217a597f5819777f08b401c"
+  },
+  {
+   "program": "libffi (Debian)",
+   "version": "3.4.8-2",
+   "path": "debian/libffi/libffi_3.4.8.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/5aaeb77d856a2178b1b6d453f5389da67ab77e93",
+   "size": 595051,
+   "sha1": "5aaeb77d856a2178b1b6d453f5389da67ab77e93",
+   "sha256": "cbb7f0b3b095dc506387ec1e35b891bfb4891d05b90a495bc69a10f2293f80ff"
+  },
+  {
+   "program": "libffi (Debian)",
+   "version": "3.4.8-2",
+   "path": "debian/libffi/libffi_3.4.8-2.dsc",
+   "url": "https://snapshot.debian.org/file/d5dfb5128d4b50eb0f00e306d46cea06ab299bdc",
+   "size": 1948,
+   "sha1": "d5dfb5128d4b50eb0f00e306d46cea06ab299bdc",
+   "sha256": "4424defe3f37c0084f062e03330b2ba3d3f927367c33be455cfacf7f85a78161"
+  },
+  {
+   "program": "libidn2 (Debian)",
+   "version": "2.3.8-2",
+   "path": "debian/libidn2/libidn2_2.3.8.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/87921bc183615550cba1ea88ac3235e045cfffc5",
+   "size": 718637,
+   "sha1": "87921bc183615550cba1ea88ac3235e045cfffc5",
+   "sha256": "bbad1678d35d28e2c62e6a2577083829461402d9e47b908791c55314a5cb5e04"
+  },
+  {
+   "program": "libidn2 (Debian)",
+   "version": "2.3.8-2",
+   "path": "debian/libidn2/libidn2_2.3.8.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/919cb9f0c0e46190ae81a72c4154e22b4aa5847b",
+   "size": 1223,
+   "sha1": "919cb9f0c0e46190ae81a72c4154e22b4aa5847b",
+   "sha256": "8995cab7db361d9d6989eab26d9b521c74236960a5d78250121c8d369b013bd8"
+  },
+  {
+   "program": "libidn2 (Debian)",
+   "version": "2.3.8-2",
+   "path": "debian/libidn2/libidn2_2.3.8-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a5dd8bd655c42ed46dddfd5a4a056435aa4251b2",
+   "size": 17532,
+   "sha1": "a5dd8bd655c42ed46dddfd5a4a056435aa4251b2",
+   "sha256": "ab95c2bab110557505ba437bc162f67a5a85fa9d8a2e55501245dc7f0fe2e412"
+  },
+  {
+   "program": "libidn2 (Debian)",
+   "version": "2.3.8-2",
+   "path": "debian/libidn2/libidn2_2.3.8-2.dsc",
+   "url": "https://snapshot.debian.org/file/f209cb443ca61fa0a9f55e603f20c98628f25a4e",
+   "size": 2961,
+   "sha1": "f209cb443ca61fa0a9f55e603f20c98628f25a4e",
+   "sha256": "af3327227dbbf12fff281f71b7feb90371d2dbe597f3129e38b93c3faadcea61"
+  },
+  {
+   "program": "libmd (Debian)",
+   "version": "1.1.0-2",
+   "path": "debian/libmd/libmd_1.1.0-2.dsc",
+   "url": "https://snapshot.debian.org/file/1240d4d6fa5945654e74f7e4e7084c79b57f3171",
+   "size": 2280,
+   "sha1": "1240d4d6fa5945654e74f7e4e7084c79b57f3171",
+   "sha256": "46cc951cd6d71bbfeff4522de66f968fb92601ec4cc622b07f6ac0a2a36ac5f0"
+  },
+  {
+   "program": "libmd (Debian)",
+   "version": "1.1.0-2",
+   "path": "debian/libmd/libmd_1.1.0.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/36302180a69e21afb53f5e30c1c2df3d75db61a9",
+   "size": 833,
+   "sha1": "36302180a69e21afb53f5e30c1c2df3d75db61a9",
+   "sha256": "402fd3024e43ab975733d09e661804a58ca58697194e4b15216b1217cfe1dadb"
+  },
+  {
+   "program": "libmd (Debian)",
+   "version": "1.1.0-2",
+   "path": "debian/libmd/libmd_1.1.0-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/7073624fcfe38f68b4faddd51c3af703883946a2",
+   "size": 8244,
+   "sha1": "7073624fcfe38f68b4faddd51c3af703883946a2",
+   "sha256": "3b6ff35fc921eb5450fa9bf2d300c9e058e3771f96f8f13f759768fadd53324c"
+  },
+  {
+   "program": "libmd (Debian)",
+   "version": "1.1.0-2",
+   "path": "debian/libmd/libmd_1.1.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/72718d5ffad112b702ba84fd40900486f8179642",
+   "size": 271228,
+   "sha1": "72718d5ffad112b702ba84fd40900486f8179642",
+   "sha256": "1bd6aa42275313af3141c7cf2e5b964e8b1fd488025caf2f971f43b00776b332"
+  },
+  {
+   "program": "libmnl (Debian)",
+   "version": "1.0.5-3",
+   "path": "debian/libmnl/libmnl_1.0.5-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/37197ca73f2802dc8c3d9c53193de542f1778d21",
+   "size": 10168,
+   "sha1": "37197ca73f2802dc8c3d9c53193de542f1778d21",
+   "sha256": "b5629925e76672654cff2f8c067961c72613c347f053a2b3fe381487bb36139c"
+  },
+  {
+   "program": "libmnl (Debian)",
+   "version": "1.0.5-3",
+   "path": "debian/libmnl/libmnl_1.0.5.orig.tar.bz2",
+   "url": "https://snapshot.debian.org/file/63c6456b77f7978a7b37e62c1b38346b2ef2d91c",
+   "size": 314791,
+   "sha1": "63c6456b77f7978a7b37e62c1b38346b2ef2d91c",
+   "sha256": "274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525"
+  },
+  {
+   "program": "libmnl (Debian)",
+   "version": "1.0.5-3",
+   "path": "debian/libmnl/libmnl_1.0.5.orig.tar.bz2.asc",
+   "url": "https://snapshot.debian.org/file/6b2a71ca7734c93fca2dabfcd8dbadce2b80d2a5",
+   "size": 833,
+   "sha1": "6b2a71ca7734c93fca2dabfcd8dbadce2b80d2a5",
+   "sha256": "7175ee1de6c831e6d7ffae3540af7fcd9c64f302351af55ff12966ecbe6a5b71"
+  },
+  {
+   "program": "libmnl (Debian)",
+   "version": "1.0.5-3",
+   "path": "debian/libmnl/libmnl_1.0.5-3.dsc",
+   "url": "https://snapshot.debian.org/file/7e54255624abc22a090cc8aa840071a298b56775",
+   "size": 2501,
+   "sha1": "7e54255624abc22a090cc8aa840071a298b56775",
+   "sha256": "a9449e856f44552d40dc91957416f1f21d4996de0736182655b2111fcd0b05b3"
+  },
+  {
+   "program": "libpng1.6 (Debian)",
+   "version": "1.6.48-1+deb13u6",
+   "path": "debian/libpng1.6/libpng1.6_1.6.48-1+deb13u6.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/2d82bfd126f10845ec1a24d1849f8afc984c661b",
+   "size": 53284,
+   "sha1": "2d82bfd126f10845ec1a24d1849f8afc984c661b",
+   "sha256": "26a8f1c2bed971ad68d3549b7cd9b517e8f2ed2f23f75a7ac348452e25c87133"
+  },
+  {
+   "program": "libpng1.6 (Debian)",
+   "version": "1.6.48-1+deb13u6",
+   "path": "debian/libpng1.6/libpng1.6_1.6.48.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/4a0d9412d92e7052f187ba3287875b0220466306",
+   "size": 1572923,
+   "sha1": "4a0d9412d92e7052f187ba3287875b0220466306",
+   "sha256": "b17e99026055727e8cba99160c3a9a7f9af788e9f786daeadded5a42243f1dd0"
+  },
+  {
+   "program": "libpng1.6 (Debian)",
+   "version": "1.6.48-1+deb13u6",
+   "path": "debian/libpng1.6/libpng1.6_1.6.48-1+deb13u6.dsc",
+   "url": "https://snapshot.debian.org/file/c6efb4301f70fad5ed6d39e01790467a10661ad3",
+   "size": 2286,
+   "sha1": "c6efb4301f70fad5ed6d39e01790467a10661ad3",
+   "sha256": "6eb8e2cb5d3fdaf0b2381058906d0003c1667295eb4b965c9c653336e61872ae"
+  },
+  {
+   "program": "libpsl (Debian)",
+   "version": "0.21.2-1.1",
+   "path": "debian/libpsl/libpsl_0.21.2-1.1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/4dc62f44cb904d29a0c26cfb770605a3f6ebbb02",
+   "size": 12120,
+   "sha1": "4dc62f44cb904d29a0c26cfb770605a3f6ebbb02",
+   "sha256": "0eccab147b6dfbfb7f5ad40fb5bd9f888d72a0fe44e7d1801811c34a9acad1a7"
+  },
+  {
+   "program": "libpsl (Debian)",
+   "version": "0.21.2-1.1",
+   "path": "debian/libpsl/libpsl_0.21.2-1.1.dsc",
+   "url": "https://snapshot.debian.org/file/afe3a20cff43619cfc7f1c13ad317a79e94a7e5c",
+   "size": 2285,
+   "sha1": "afe3a20cff43619cfc7f1c13ad317a79e94a7e5c",
+   "sha256": "b9b5496ca2bffb827cb0b2d997469908a2b7a7475c20a11c02f9dcd1ed2a0cc9"
+  },
+  {
+   "program": "libpsl (Debian)",
+   "version": "0.21.2-1.1",
+   "path": "debian/libpsl/libpsl_0.21.2.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/eff866df9906dd254f1a54cc0e51f051cc42e61d",
+   "size": 1870352,
+   "sha1": "eff866df9906dd254f1a54cc0e51f051cc42e61d",
+   "sha256": "11e34380f2c81d6e72c710464aae3b680df4ddcc1007826c630fb03c7ca6aa54"
+  },
+  {
+   "program": "libseccomp (Debian)",
+   "version": "2.6.0-2",
+   "path": "debian/libseccomp/libseccomp_2.6.0-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/2e7b2ad26b39ade9ee22652047d2c2c40a04991b",
+   "size": 20800,
+   "sha1": "2e7b2ad26b39ade9ee22652047d2c2c40a04991b",
+   "sha256": "ed705ec85719403e77d004c99c0b06b795f090c66fcae265c4bcf37ffea9cc27"
+  },
+  {
+   "program": "libseccomp (Debian)",
+   "version": "2.6.0-2",
+   "path": "debian/libseccomp/libseccomp_2.6.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/2eb0222d379756bd5f0a52c0488a20e3311bbf00",
+   "size": 685655,
+   "sha1": "2eb0222d379756bd5f0a52c0488a20e3311bbf00",
+   "sha256": "83b6085232d1588c379dc9b9cae47bb37407cf262e6e74993c61ba72d2a784dc"
+  },
+  {
+   "program": "libseccomp (Debian)",
+   "version": "2.6.0-2",
+   "path": "debian/libseccomp/libseccomp_2.6.0-2.dsc",
+   "url": "https://snapshot.debian.org/file/6cfdde70eba246af6ae8fc25814318164e80f72f",
+   "size": 2622,
+   "sha1": "6cfdde70eba246af6ae8fc25814318164e80f72f",
+   "sha256": "d05f94536558d34fa339326c6f958a3357b51efac8234470b5d97b69472db765"
+  },
+  {
+   "program": "libseccomp (Debian)",
+   "version": "2.6.0-2",
+   "path": "debian/libseccomp/libseccomp_2.6.0.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/a3a445eac376025b8b55998ac7c9ceb92db9a0d3",
+   "size": 833,
+   "sha1": "a3a445eac376025b8b55998ac7c9ceb92db9a0d3",
+   "sha256": "52e338fa958128293cbd25d2be189e34da41c4f4abbb1b641cf58f373c001f94"
+  },
+  {
+   "program": "libselinux (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libselinux/libselinux_3.8.1-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/5999a5d34d86dbf2379f1a41abe8cb9706721d8d",
+   "size": 37812,
+   "sha1": "5999a5d34d86dbf2379f1a41abe8cb9706721d8d",
+   "sha256": "1af25952374f083cf3d6d0edd5beb938f2e53c30eb404afa1e32fcd1cb127db7"
+  },
+  {
+   "program": "libselinux (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libselinux/libselinux_3.8.1-1.dsc",
+   "url": "https://snapshot.debian.org/file/6af7920fefad36d817bb5f4e39507de9a08668dd",
+   "size": 3013,
+   "sha1": "6af7920fefad36d817bb5f4e39507de9a08668dd",
+   "sha256": "e430b782a396e266f86c32fa779efadebfd40e6a0d10ddbd786fc47905f723b9"
+  },
+  {
+   "program": "libselinux (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libselinux/libselinux_3.8.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/e039453ee0b5ebb980ddf082a2b1024171913834",
+   "size": 204411,
+   "sha1": "e039453ee0b5ebb980ddf082a2b1024171913834",
+   "sha256": "ec2d2789f931152d21c1db1eb4bc202ce4eccede34d9be9e360e3b45243cee2c"
+  },
+  {
+   "program": "libselinux (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libselinux/libselinux_3.8.1.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/f43f4b604b59642e23e41713fb7ba465094f5fd3",
+   "size": 833,
+   "sha1": "f43f4b604b59642e23e41713fb7ba465094f5fd3",
+   "sha256": "7f983714a780d89f7677e7ba140ce29974022b8ba225f60246b6c33de1477dd6"
+  },
+  {
+   "program": "libsemanage (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsemanage/libsemanage_3.8.1.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/13e857e719133b658b5ce7870e2fd8629364ce9e",
+   "size": 833,
+   "sha1": "13e857e719133b658b5ce7870e2fd8629364ce9e",
+   "sha256": "5b4856cb5823fba1b247ff1b5355692706da68a4df61a936d1b33b1f9e9b2f3d"
+  },
+  {
+   "program": "libsemanage (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsemanage/libsemanage_3.8.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/6cd27679ad83becede4ac4d92beea54dabbe695a",
+   "size": 184618,
+   "sha1": "6cd27679ad83becede4ac4d92beea54dabbe695a",
+   "sha256": "7b39127b219cc70bfd935a4af6b0f2ba83d4b35c916f253c7e942c23ab490f07"
+  },
+  {
+   "program": "libsemanage (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsemanage/libsemanage_3.8.1-1.dsc",
+   "url": "https://snapshot.debian.org/file/74bd19c38e0821c833f2c3b70f0dd14e5dad7b20",
+   "size": 2992,
+   "sha1": "74bd19c38e0821c833f2c3b70f0dd14e5dad7b20",
+   "sha256": "b22bfc4ab2cd47fac46cc9e45d418bb30eb540c3e5c1052d6c669f53e180e4e5"
+  },
+  {
+   "program": "libsemanage (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsemanage/libsemanage_3.8.1-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b3faa24ae0a937771fa9338e66650cacc22e2a53",
+   "size": 37572,
+   "sha1": "b3faa24ae0a937771fa9338e66650cacc22e2a53",
+   "sha256": "6d1e5bd4d06bbd25ced1b75fba394c3e2157bd604cf1cd33fb581793d70bd7b8"
+  },
+  {
+   "program": "libsepol (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsepol/libsepol_3.8.1.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/6ef55c7f475df3fca85be45bd6570e539d8fa255",
+   "size": 833,
+   "sha1": "6ef55c7f475df3fca85be45bd6570e539d8fa255",
+   "sha256": "183f6cf96054986704d4224f89518e9139370385c43a533078f45ca688dca8b6"
+  },
+  {
+   "program": "libsepol (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsepol/libsepol_3.8.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/7ae668832ae5456c363bda01cc2698c5d142102f",
+   "size": 513830,
+   "sha1": "7ae668832ae5456c363bda01cc2698c5d142102f",
+   "sha256": "0e78705305f955abd4c0654d37a5477ee26349ab74db9e2b03a7868897ae1ddf"
+  },
+  {
+   "program": "libsepol (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsepol/libsepol_3.8.1-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/7ba9eb7910f59be4932f4d0b1a0bd8d35f0aaa46",
+   "size": 21432,
+   "sha1": "7ba9eb7910f59be4932f4d0b1a0bd8d35f0aaa46",
+   "sha256": "7aac515a941f8dd19581b16c664b3098962e6a8ed7fa0afdafd306a85c667619"
+  },
+  {
+   "program": "libsepol (Debian)",
+   "version": "3.8.1-1",
+   "path": "debian/libsepol/libsepol_3.8.1-1.dsc",
+   "url": "https://snapshot.debian.org/file/fc4625ed3b1317ca6ced73b6a64a9438fa7946f5",
+   "size": 2347,
+   "sha1": "fc4625ed3b1317ca6ced73b6a64a9438fa7946f5",
+   "sha256": "0351ffc8c3f66918c9e4ecae9244ae2af27857d8795e424e384ddda794718c34"
+  },
+  {
+   "program": "libssh2 (Debian)",
+   "version": "1.11.1-1+deb13u2",
+   "path": "debian/libssh2/libssh2_1.11.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/61c721696f08bf91d23dd59b766bac65e9a78b04",
+   "size": 1093012,
+   "sha1": "61c721696f08bf91d23dd59b766bac65e9a78b04",
+   "sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7"
+  },
+  {
+   "program": "libssh2 (Debian)",
+   "version": "1.11.1-1+deb13u2",
+   "path": "debian/libssh2/libssh2_1.11.1-1+deb13u2.dsc",
+   "url": "https://snapshot.debian.org/file/69e72fe5f7d7b989fb9ca76f32ee3e3e62b779be",
+   "size": 2351,
+   "sha1": "69e72fe5f7d7b989fb9ca76f32ee3e3e62b779be",
+   "sha256": "f584c22bccd948a432cc56f64adb896af2cb26d9b38bcaac13cdc7907e766599"
+  },
+  {
+   "program": "libssh2 (Debian)",
+   "version": "1.11.1-1+deb13u2",
+   "path": "debian/libssh2/libssh2_1.11.1.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/d1d810ea2c4807fe71b0b66c784bd874ad5b9c67",
+   "size": 488,
+   "sha1": "d1d810ea2c4807fe71b0b66c784bd874ad5b9c67",
+   "sha256": "f5618c9356a1d5a8059d6cf64015d86547f06b2b8b1f542fbbaf381a736c8075"
+  },
+  {
+   "program": "libssh2 (Debian)",
+   "version": "1.11.1-1+deb13u2",
+   "path": "debian/libssh2/libssh2_1.11.1-1+deb13u2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/df9b9e0ab4548a6fb65d1a8a656b43d5f5a4f28e",
+   "size": 20956,
+   "sha1": "df9b9e0ab4548a6fb65d1a8a656b43d5f5a4f28e",
+   "sha256": "ee81e3ea0d65fdbc979c50f1433966d0139e33ac09242d7dc7c83567139126a7"
+  },
+  {
+   "program": "libtasn1-6 (Debian)",
+   "version": "4.20.0-2+deb13u1",
+   "path": "debian/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/2783dd78e3576d56d88d38d12ee89f4e4ba6d903",
+   "size": 2697,
+   "sha1": "2783dd78e3576d56d88d38d12ee89f4e4ba6d903",
+   "sha256": "3f8b0e7ddd5325278b1164f260e45e785e5907309d76b703c8716d068f9cd7e9"
+  },
+  {
+   "program": "libtasn1-6 (Debian)",
+   "version": "4.20.0-2+deb13u1",
+   "path": "debian/libtasn1-6/libtasn1-6_4.20.0.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/b59bd89f65680b9da67ebea07982c4d763188170",
+   "size": 1223,
+   "sha1": "b59bd89f65680b9da67ebea07982c4d763188170",
+   "sha256": "0faa628b6a3e4bb84ca5f00f127c6dfa1fc96a7ad88030dd7aa048753cf4b201"
+  },
+  {
+   "program": "libtasn1-6 (Debian)",
+   "version": "4.20.0-2+deb13u1",
+   "path": "debian/libtasn1-6/libtasn1-6_4.20.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/ef6a358e16e056476b4be121ed2fb2ce11d791ed",
+   "size": 1783873,
+   "sha1": "ef6a358e16e056476b4be121ed2fb2ce11d791ed",
+   "sha256": "92e0e3bd4c02d4aeee76036b2ddd83f0c732ba4cda5cb71d583272b23587a76c"
+  },
+  {
+   "program": "libtasn1-6 (Debian)",
+   "version": "4.20.0-2+deb13u1",
+   "path": "debian/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/fa7965b3141871d5556df3b87ce7af13ad4f0e41",
+   "size": 19196,
+   "sha1": "fa7965b3141871d5556df3b87ce7af13ad4f0e41",
+   "sha256": "c1ba650436b6a9fc5fac5ea494ab20caf7adb29a3713067e8b665d2f2f325cb1"
+  },
+  {
+   "program": "libtirpc (Debian)",
+   "version": "1.3.6+ds-1",
+   "path": "debian/libtirpc/libtirpc_1.3.6+ds-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b03e3ed80533e70ad6e872834d42c9e589190057",
+   "size": 11924,
+   "sha1": "b03e3ed80533e70ad6e872834d42c9e589190057",
+   "sha256": "3aecc6669961a233b6adda8a1d2136777b68dcf64c61dd6986262199b2e5b95b"
+  },
+  {
+   "program": "libtirpc (Debian)",
+   "version": "1.3.6+ds-1",
+   "path": "debian/libtirpc/libtirpc_1.3.6+ds-1.dsc",
+   "url": "https://snapshot.debian.org/file/b1514b8adbbf52ab92b7ea962036dd74b1b54512",
+   "size": 2154,
+   "sha1": "b1514b8adbbf52ab92b7ea962036dd74b1b54512",
+   "sha256": "737f9f15b21f8ea4226a2aa8c18c956e69e6eb3546c4c8ec9f5194380e2cd4e6"
+  },
+  {
+   "program": "libtirpc (Debian)",
+   "version": "1.3.6+ds-1",
+   "path": "debian/libtirpc/libtirpc_1.3.6+ds.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/bf97081e84102d60e2c11216044f0a19dfa2e2a5",
+   "size": 704513,
+   "sha1": "bf97081e84102d60e2c11216044f0a19dfa2e2a5",
+   "sha256": "f9eeeb368d733e11f18ddb750a41bdf9089ba5f9476404da848c2cd295624f0d"
+  },
+  {
+   "program": "libunistring (Debian)",
+   "version": "1.3-2",
+   "path": "debian/libunistring/libunistring_1.3-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/296a2e0fb41c78ece677214334d35dc9538ddd28",
+   "size": 28480,
+   "sha1": "296a2e0fb41c78ece677214334d35dc9538ddd28",
+   "sha256": "feaf9761d365430178ea46feefeb602b435c21acf5924918e2257238e0378fc9"
+  },
+  {
+   "program": "libunistring (Debian)",
+   "version": "1.3-2",
+   "path": "debian/libunistring/libunistring_1.3.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/55a0c8607ee3753a0cf716135b95f87482946e5b",
+   "size": 2753448,
+   "sha1": "55a0c8607ee3753a0cf716135b95f87482946e5b",
+   "sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527"
+  },
+  {
+   "program": "libunistring (Debian)",
+   "version": "1.3-2",
+   "path": "debian/libunistring/libunistring_1.3.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/ef6aece774a9b4a55e5110a5452ed6ef146f663b",
+   "size": 833,
+   "sha1": "ef6aece774a9b4a55e5110a5452ed6ef146f663b",
+   "sha256": "62201b5b7ce9c0b033c50cefa5d7769dff4b7cee8205572e0cf917653cae9e33"
+  },
+  {
+   "program": "libunistring (Debian)",
+   "version": "1.3-2",
+   "path": "debian/libunistring/libunistring_1.3-2.dsc",
+   "url": "https://snapshot.debian.org/file/fccacc11ee45d9a30933cb8fac837a72524b4a04",
+   "size": 2215,
+   "sha1": "fccacc11ee45d9a30933cb8fac837a72524b4a04",
+   "sha256": "0c09938cace7fbbf36c73af8bc2243fd2f70d3fe336539e8d4c10d0e61742571"
+  },
+  {
+   "program": "libxau (Debian)",
+   "version": "1:1.0.11-1",
+   "path": "debian/libxau/libxau_1.0.11.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/04415dc4640acb6a2acfa9858be36d7802704eaa",
+   "size": 404973,
+   "sha1": "04415dc4640acb6a2acfa9858be36d7802704eaa",
+   "sha256": "3a321aaceb803577a4776a5efe78836eb095a9e44bbc7a465d29463e1a14f189"
+  },
+  {
+   "program": "libxau (Debian)",
+   "version": "1:1.0.11-1",
+   "path": "debian/libxau/libxau_1.0.11-1.diff.gz",
+   "url": "https://snapshot.debian.org/file/2d8ba0fb2b06e1478ac7c1f69f1c993731705d41",
+   "size": 22671,
+   "sha1": "2d8ba0fb2b06e1478ac7c1f69f1c993731705d41",
+   "sha256": "0af3f94102f73c585c48a6b17f54c92e154f6b560a061871d437bd720edd5314"
+  },
+  {
+   "program": "libxau (Debian)",
+   "version": "1:1.0.11-1",
+   "path": "debian/libxau/libxau_1.0.11-1.dsc",
+   "url": "https://snapshot.debian.org/file/8db0f14ee3ab862b913760723a67df0abdbbb109",
+   "size": 2213,
+   "sha1": "8db0f14ee3ab862b913760723a67df0abdbbb109",
+   "sha256": "6058ab58b243ae2b175eee067b868f37b74cd4e8cc40b90607ce6d9ee99c50f9"
+  },
+  {
+   "program": "libxau (Debian)",
+   "version": "1:1.0.11-1",
+   "path": "debian/libxau/libxau_1.0.11.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/fd93500acfdcc89c875d2e6c00ccad55688d1d7c",
+   "size": 358,
+   "sha1": "fd93500acfdcc89c875d2e6c00ccad55688d1d7c",
+   "sha256": "72320a0c036cc2d36bebdd7d279c402620e2f3553f639581dfb23736803ce258"
+  },
+  {
+   "program": "libxcb (Debian)",
+   "version": "1.17.0-2",
+   "path": "debian/libxcb/libxcb_1.17.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/220ec81181bcd8bf5a8367610858673e8de6e705",
+   "size": 661593,
+   "sha1": "220ec81181bcd8bf5a8367610858673e8de6e705",
+   "sha256": "2c69287424c9e2128cb47ffe92171e10417041ec2963bceafb65cb3fcf8f0b85"
+  },
+  {
+   "program": "libxcb (Debian)",
+   "version": "1.17.0-2",
+   "path": "debian/libxcb/libxcb_1.17.0-2.diff.gz",
+   "url": "https://snapshot.debian.org/file/365b0f86925e0bb58f8ea27a6090a12d0278c516",
+   "size": 28069,
+   "sha1": "365b0f86925e0bb58f8ea27a6090a12d0278c516",
+   "sha256": "c5b33b67a61d0d1c1b624bf88a8150f4be1ba9b46e855e38f03a8f73858af558"
+  },
+  {
+   "program": "libxcb (Debian)",
+   "version": "1.17.0-2",
+   "path": "debian/libxcb/libxcb_1.17.0-2.dsc",
+   "url": "https://snapshot.debian.org/file/a4c891dace6227bdd9663f24161ddf57cb1c4706",
+   "size": 5318,
+   "sha1": "a4c891dace6227bdd9663f24161ddf57cb1c4706",
+   "sha256": "b2728d156f79d2e757e7378cfcefca52bd570739d2efffa87e1aaeaf4f21de3a"
+  },
+  {
+   "program": "libxcrypt (Debian)",
+   "version": "1:4.4.38-1",
+   "path": "debian/libxcrypt/libxcrypt_4.4.38.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/1ddb65a7d360d026586ee83b35430b0d1da39b34",
+   "size": 394216,
+   "sha1": "1ddb65a7d360d026586ee83b35430b0d1da39b34",
+   "sha256": "6a275a356622c64ba9f693892215dbb399c003a7a4afeed9c4c74070eaab20f4"
+  },
+  {
+   "program": "libxcrypt (Debian)",
+   "version": "1:4.4.38-1",
+   "path": "debian/libxcrypt/libxcrypt_4.4.38-1.dsc",
+   "url": "https://snapshot.debian.org/file/554bbfe851512b6f83b8035d8608591d8311d1cf",
+   "size": 1573,
+   "sha1": "554bbfe851512b6f83b8035d8608591d8311d1cf",
+   "sha256": "feba1874a84616791c1c17f9a290c9e97562b2904b3b0200edc82a2db54f3f07"
+  },
+  {
+   "program": "libxcrypt (Debian)",
+   "version": "1:4.4.38-1",
+   "path": "debian/libxcrypt/libxcrypt_4.4.38-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a153f83a63de70924cdd8c04d06f6e3edef57505",
+   "size": 8512,
+   "sha1": "a153f83a63de70924cdd8c04d06f6e3edef57505",
+   "sha256": "6b87bcb5325e417ab3f4c01c364233444b4c9008a69ec1d6fababb3f6e693a5e"
+  },
+  {
+   "program": "libxdmcp (Debian)",
+   "version": "1:1.1.5-1",
+   "path": "debian/libxdmcp/libxdmcp_1.1.5-1.diff.gz",
+   "url": "https://snapshot.debian.org/file/8c979892e20d8c5e7aed60c51bdfea5a8acfe9fd",
+   "size": 9764,
+   "sha1": "8c979892e20d8c5e7aed60c51bdfea5a8acfe9fd",
+   "sha256": "7ec2e7da28c38723aa115ce2bd18389f7d73e716b0f50bec9e6e0d1b24f19954"
+  },
+  {
+   "program": "libxdmcp (Debian)",
+   "version": "1:1.1.5-1",
+   "path": "debian/libxdmcp/libxdmcp_1.1.5.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/d3417a0844c48c4b77155ef29528fd78d10969d4",
+   "size": 833,
+   "sha1": "d3417a0844c48c4b77155ef29528fd78d10969d4",
+   "sha256": "0c7666da02d66ab785584cd16a6f9324f0d949555734e70b3b1385e525c7860b"
+  },
+  {
+   "program": "libxdmcp (Debian)",
+   "version": "1:1.1.5-1",
+   "path": "debian/libxdmcp/libxdmcp_1.1.5-1.dsc",
+   "url": "https://snapshot.debian.org/file/e21b280e178810e34c51d2cf8538046e43d6ae50",
+   "size": 2331,
+   "sha1": "e21b280e178810e34c51d2cf8538046e43d6ae50",
+   "sha256": "d4a124405528eba3cf8794cc4fb8c4339ad74e79dd916fc0565b3a30c9fc1fe3"
+  },
+  {
+   "program": "libxdmcp (Debian)",
+   "version": "1:1.1.5-1",
+   "path": "debian/libxdmcp/libxdmcp_1.1.5.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/f4252223246b2cf8e3ef627c027409a397f32ebd",
+   "size": 442597,
+   "sha1": "f4252223246b2cf8e3ef627c027409a397f32ebd",
+   "sha256": "31a7abc4f129dcf6f27ae912c3eedcb94d25ad2e8f317f69df6eda0bc4e4f2f3"
+  },
+  {
+   "program": "libzstd (Debian)",
+   "version": "1.5.7+dfsg-1",
+   "path": "debian/libzstd/libzstd_1.5.7+dfsg.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/232037627d9d8bd80033e4316bdb62f737c9968f",
+   "size": 1834780,
+   "sha1": "232037627d9d8bd80033e4316bdb62f737c9968f",
+   "sha256": "0c092ef267edce57ba7f3f2645c861f72eaf5e76273c6c3632869423464b90a5"
+  },
+  {
+   "program": "libzstd (Debian)",
+   "version": "1.5.7+dfsg-1",
+   "path": "debian/libzstd/libzstd_1.5.7+dfsg-1.dsc",
+   "url": "https://snapshot.debian.org/file/5882e87bb6e8f39c83044b4aefa3b819b1310e67",
+   "size": 2371,
+   "sha1": "5882e87bb6e8f39c83044b4aefa3b819b1310e67",
+   "sha256": "8f6ab97fa772d921334e50fa5756a0951e23c718dc913e43a228f28c1a23adf9"
+  },
+  {
+   "program": "libzstd (Debian)",
+   "version": "1.5.7+dfsg-1",
+   "path": "debian/libzstd/libzstd_1.5.7+dfsg-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/899c78a644062eefb4cb056a23e22c5aed8cd4f4",
+   "size": 23036,
+   "sha1": "899c78a644062eefb4cb056a23e22c5aed8cd4f4",
+   "sha256": "5e88424d919941291f79e1bfada6cb1a6f748671d9de7d4b7d931f361f183a15"
+  },
+  {
+   "program": "lz4 (Debian)",
+   "version": "1.10.0-4",
+   "path": "debian/lz4/lz4_1.10.0-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/1a12361295cb206d28afa6461cfe1e2466bfd1e8",
+   "size": 8080,
+   "sha1": "1a12361295cb206d28afa6461cfe1e2466bfd1e8",
+   "sha256": "8d276c3254182c2c9cf319b9a6504cf257c56b441f37d3db8ad97d33d46a0911"
+  },
+  {
+   "program": "lz4 (Debian)",
+   "version": "1.10.0-4",
+   "path": "debian/lz4/lz4_1.10.0-4.dsc",
+   "url": "https://snapshot.debian.org/file/6d870247eeda54129ef9a6b7a81d7f8d5377ff31",
+   "size": 1941,
+   "sha1": "6d870247eeda54129ef9a6b7a81d7f8d5377ff31",
+   "sha256": "394c635aa75a21cd5896680e48821c05336645072ae866b2717d53f36b9ba851"
+  },
+  {
+   "program": "lz4 (Debian)",
+   "version": "1.10.0-4",
+   "path": "debian/lz4/lz4_1.10.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/e6a01c6d457365f9e26bc440394daab80ab0aff0",
+   "size": 387114,
+   "sha1": "e6a01c6d457365f9e26bc440394daab80ab0aff0",
+   "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b"
+  },
+  {
+   "program": "mawk (Debian)",
+   "version": "1.3.4.20250131-1",
+   "path": "debian/mawk/mawk_1.3.4.20250131-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/6ce8be9766f59cec41c4463ea632649eed5676fc",
+   "size": 16008,
+   "sha1": "6ce8be9766f59cec41c4463ea632649eed5676fc",
+   "sha256": "23dea8244bf4f116ec3cd202ab5d4693207d82d986cd0a3d79442b916be4e2b7"
+  },
+  {
+   "program": "mawk (Debian)",
+   "version": "1.3.4.20250131-1",
+   "path": "debian/mawk/mawk_1.3.4.20250131.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/77ccc0eef274106391fe509ab0adfcfcc745a676",
+   "size": 729,
+   "sha1": "77ccc0eef274106391fe509ab0adfcfcc745a676",
+   "sha256": "bc83f127727edb42a91d516770c8d0d3cdb5f6e541aa3cb5213b79dae494db95"
+  },
+  {
+   "program": "mawk (Debian)",
+   "version": "1.3.4.20250131-1",
+   "path": "debian/mawk/mawk_1.3.4.20250131-1.dsc",
+   "url": "https://snapshot.debian.org/file/8f63fbdec6d94845289d707e25efdb74f0a1ac8e",
+   "size": 2969,
+   "sha1": "8f63fbdec6d94845289d707e25efdb74f0a1ac8e",
+   "sha256": "147dd01670e2ebf61f3c78470e0025b87d14e69c7ba9cfafd54da32a355dea84"
+  },
+  {
+   "program": "mawk (Debian)",
+   "version": "1.3.4.20250131-1",
+   "path": "debian/mawk/mawk_1.3.4.20250131.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/cc9d8dfb14c35a4d06e4ef3cf694d8e960e266e3",
+   "size": 433213,
+   "sha1": "cc9d8dfb14c35a4d06e4ef3cf694d8e960e266e3",
+   "sha256": "51bcb82d577b141d896d9d9c3077d7aaa209490132e9f2b9573ba8511b3835be"
+  },
+  {
+   "program": "ncurses (Debian)",
+   "version": "6.5+20250216-2",
+   "path": "debian/ncurses/ncurses_6.5+20250216-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/025a3164026bef20a1872b0cc9107236d5738a4a",
+   "size": 50420,
+   "sha1": "025a3164026bef20a1872b0cc9107236d5738a4a",
+   "sha256": "546930a8992ae3325d8c38378f290265d969cf6333cfae9648ac6d69e1e8a8a6"
+  },
+  {
+   "program": "ncurses (Debian)",
+   "version": "6.5+20250216-2",
+   "path": "debian/ncurses/ncurses_6.5+20250216-2.dsc",
+   "url": "https://snapshot.debian.org/file/69f4cedccc8fe157ec94ea231017d65e37cde091",
+   "size": 3890,
+   "sha1": "69f4cedccc8fe157ec94ea231017d65e37cde091",
+   "sha256": "00539cc2bc6bb84be1b8a8a5decf606682e14b6f39b76b9aa090e65d2c2d4580"
+  },
+  {
+   "program": "ncurses (Debian)",
+   "version": "6.5+20250216-2",
+   "path": "debian/ncurses/ncurses_6.5+20250216.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/df154cc6de3378e3705f4db1ce663d38a9c765d9",
+   "size": 729,
+   "sha1": "df154cc6de3378e3705f4db1ce663d38a9c765d9",
+   "sha256": "64f4d17923322176c44079f18f170e2164a59d551d7e4e9c1a6e4eebedc5dd6f"
+  },
+  {
+   "program": "ncurses (Debian)",
+   "version": "6.5+20250216-2",
+   "path": "debian/ncurses/ncurses_6.5+20250216.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/e9a1792b02cd603c5a094dadc5046d5440723c4b",
+   "size": 3774714,
+   "sha1": "e9a1792b02cd603c5a094dadc5046d5440723c4b",
+   "sha256": "b37baafa436e7133bb12a185cb8f60e1599b1947e9f0181c76f3190acf28b6eb"
+  },
+  {
+   "program": "nettle (Debian)",
+   "version": "3.10.1-1",
+   "path": "debian/nettle/nettle_3.10.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/7b2881587b42d0748de55a39491c14f96adde821",
+   "size": 2643267,
+   "sha1": "7b2881587b42d0748de55a39491c14f96adde821",
+   "sha256": "b0fcdd7fc0cdea6e80dcf1dd85ba794af0d5b4a57e26397eee3bc193272d9132"
+  },
+  {
+   "program": "nettle (Debian)",
+   "version": "3.10.1-1",
+   "path": "debian/nettle/nettle_3.10.1-1.dsc",
+   "url": "https://snapshot.debian.org/file/9f8922b81b23705fcacf6c8f5dcd6727523250b2",
+   "size": 2053,
+   "sha1": "9f8922b81b23705fcacf6c8f5dcd6727523250b2",
+   "sha256": "7b440850ce04b341363f3f5e23dfb9f96ebf7d52e0ef7ba2d07120c90ca61b3c"
+  },
+  {
+   "program": "nettle (Debian)",
+   "version": "3.10.1-1",
+   "path": "debian/nettle/nettle_3.10.1-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a893d45b20ec91e65f1a8645e50619e788e277b7",
+   "size": 25036,
+   "sha1": "a893d45b20ec91e65f1a8645e50619e788e277b7",
+   "sha256": "2d40d02ddac5985d8833532a17a0ef96cb685ee0547ee9617ec13793b22e34c6"
+  },
+  {
+   "program": "nghttp2 (Debian)",
+   "version": "1.64.0-1.1+deb13u1",
+   "path": "debian/nghttp2/nghttp2_1.64.0-1.1+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/2bace9a54aa2669f85232c8967da5895d06e9127",
+   "size": 2201,
+   "sha1": "2bace9a54aa2669f85232c8967da5895d06e9127",
+   "sha256": "11f4603a9f417bc3d195be36cb462bb9df0657f52b72dd9276453a31bc0227c7"
+  },
+  {
+   "program": "nghttp2 (Debian)",
+   "version": "1.64.0-1.1+deb13u1",
+   "path": "debian/nghttp2/nghttp2_1.64.0-1.1+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/3edbadb61b38b529ba29b86c566523d8f778c36d",
+   "size": 42120,
+   "sha1": "3edbadb61b38b529ba29b86c566523d8f778c36d",
+   "sha256": "e16478701c5c007aa8761dc30c01090b2217199558bd1017b1d237db463d758c"
+  },
+  {
+   "program": "nghttp2 (Debian)",
+   "version": "1.64.0-1.1+deb13u1",
+   "path": "debian/nghttp2/nghttp2_1.64.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/422ab3102d4d22ff363fbababe9f66e2ae38db45",
+   "size": 1069782,
+   "sha1": "422ab3102d4d22ff363fbababe9f66e2ae38db45",
+   "sha256": "b452dc69a1fcbc9375389b8b154175d8b7b125cdd713fc426774c2b79a1ebd77"
+  },
+  {
+   "program": "nghttp3 (Debian)",
+   "version": "1.8.0-1",
+   "path": "debian/nghttp3/nghttp3_1.8.0-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/517335e8b99fb935c83e1f1539e42ed7a33afcc5",
+   "size": 8228,
+   "sha1": "517335e8b99fb935c83e1f1539e42ed7a33afcc5",
+   "sha256": "fc0cfa954de5b8fef85bd13e1edcbfccb463ce211905e925921b608390c840c9"
+  },
+  {
+   "program": "nghttp3 (Debian)",
+   "version": "1.8.0-1",
+   "path": "debian/nghttp3/nghttp3_1.8.0-1.dsc",
+   "url": "https://snapshot.debian.org/file/9add331c308c2b7d75de6b9d6aedd4326f310469",
+   "size": 1603,
+   "sha1": "9add331c308c2b7d75de6b9d6aedd4326f310469",
+   "sha256": "ffc623e78be62361a82f0a2e7b9a19ff0bcdfc371b8bcc1842039499a12adba2"
+  },
+  {
+   "program": "nghttp3 (Debian)",
+   "version": "1.8.0-1",
+   "path": "debian/nghttp3/nghttp3_1.8.0.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/b37831e95a6c305cada10abe0ae8f70c11b566cf",
+   "size": 833,
+   "sha1": "b37831e95a6c305cada10abe0ae8f70c11b566cf",
+   "sha256": "c2549dd50a5ad392610d108244357c1cc750fd5bf4a5ef91de1d94d11c49b0cf"
+  },
+  {
+   "program": "nghttp3 (Debian)",
+   "version": "1.8.0-1",
+   "path": "debian/nghttp3/nghttp3_1.8.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/fe62ddc33fdcfde3be1ea71159c25be73707cde0",
+   "size": 398640,
+   "sha1": "fe62ddc33fdcfde3be1ea71159c25be73707cde0",
+   "sha256": "a9dd28970977e6802a3eaf2cfaeae6d0fae60c8d2c0f2c4ce600036a7998ee9a"
+  },
+  {
+   "program": "openldap (Debian)",
+   "version": "2.6.10+dfsg-1",
+   "path": "debian/openldap/openldap_2.6.10+dfsg-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/15c0b615a0d3c06e26ea75e80b68f2203d69bba2",
+   "size": 170112,
+   "sha1": "15c0b615a0d3c06e26ea75e80b68f2203d69bba2",
+   "sha256": "2dc95ade5655d67c9043e45b5601734fdb7f668267682d087b595a80de24a500"
+  },
+  {
+   "program": "openldap (Debian)",
+   "version": "2.6.10+dfsg-1",
+   "path": "debian/openldap/openldap_2.6.10+dfsg-1.dsc",
+   "url": "https://snapshot.debian.org/file/c1d91b58b5793b65781128f929818b16a7c31519",
+   "size": 3285,
+   "sha1": "c1d91b58b5793b65781128f929818b16a7c31519",
+   "sha256": "05cdd431ef995904f094f4464ca78d5d3b2abdbe4eefacd72446ff8443a2ffac"
+  },
+  {
+   "program": "openldap (Debian)",
+   "version": "2.6.10+dfsg-1",
+   "path": "debian/openldap/openldap_2.6.10+dfsg.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/fedb1576cd4dcfe9838d6ac4b00592698a97b086",
+   "size": 3754560,
+   "sha1": "fedb1576cd4dcfe9838d6ac4b00592698a97b086",
+   "sha256": "e871102bda1e42155fd4d6be4825a297e1c593cb0907b84fc7dde888dc847877"
+  },
+  {
+   "program": "openssl (Debian)",
+   "version": "3.5.7-1~deb13u3",
+   "path": "debian/openssl/openssl_3.5.7-1~deb13u3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/11a6b388b1ce45f8c60021ed66f8772f7c963c62",
+   "size": 147344,
+   "sha1": "11a6b388b1ce45f8c60021ed66f8772f7c963c62",
+   "sha256": "0a427fdc3e773f4119a7dd5b36d1f0903a163cf4ea15d812bb823b251ff1cbc5"
+  },
+  {
+   "program": "openssl (Debian)",
+   "version": "3.5.7-1~deb13u3",
+   "path": "debian/openssl/openssl_3.5.7.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/53d331880fbde8e6fe25870d5325a61201f6264d",
+   "size": 53153930,
+   "sha1": "53d331880fbde8e6fe25870d5325a61201f6264d",
+   "sha256": "a8c0d28a529ca480f9f36cf5792e2cd21984552a3c8e4aa11a24aa31aeac98e8"
+  },
+  {
+   "program": "openssl (Debian)",
+   "version": "3.5.7-1~deb13u3",
+   "path": "debian/openssl/openssl_3.5.7.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/9408998095f984b36591732286ef1df1ba7ce492",
+   "size": 833,
+   "sha1": "9408998095f984b36591732286ef1df1ba7ce492",
+   "sha256": "d3d082bee3f658c31db53af625eceecf29d777c7010394bed5787ebcc98abdf2"
+  },
+  {
+   "program": "openssl (Debian)",
+   "version": "3.5.7-1~deb13u3",
+   "path": "debian/openssl/openssl_3.5.7-1~deb13u3.dsc",
+   "url": "https://snapshot.debian.org/file/db56cd5070f847d98b8fec3dde05ce8ee276ba64",
+   "size": 2710,
+   "sha1": "db56cd5070f847d98b8fec3dde05ce8ee276ba64",
+   "sha256": "9cdb0d9daf0773ca5c0f3f5ea1fc59b1106a99e005a5c048948b826e8d3b47e1"
+  },
+  {
+   "program": "p11-kit (Debian)",
+   "version": "0.25.5-3",
+   "path": "debian/p11-kit/p11-kit_0.25.5-3.dsc",
+   "url": "https://snapshot.debian.org/file/793354334de312a68b5c0dfc3e36eb93a731333d",
+   "size": 2538,
+   "sha1": "793354334de312a68b5c0dfc3e36eb93a731333d",
+   "sha256": "65e21a68dd942741bba82f5bf20901f616b64de91a976d92a54a0cb314896544"
+  },
+  {
+   "program": "p11-kit (Debian)",
+   "version": "0.25.5-3",
+   "path": "debian/p11-kit/p11-kit_0.25.5.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/c3a1607be931656bbc8a9e2ba3209ee1d3314f99",
+   "size": 1002056,
+   "sha1": "c3a1607be931656bbc8a9e2ba3209ee1d3314f99",
+   "sha256": "04d0a86450cdb1be018f26af6699857171a188ac6d5b8c90786a60854e1198e5"
+  },
+  {
+   "program": "p11-kit (Debian)",
+   "version": "0.25.5-3",
+   "path": "debian/p11-kit/p11-kit_0.25.5.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/e4a151a95afd2daeaff936bb3ea4752557644e69",
+   "size": 228,
+   "sha1": "e4a151a95afd2daeaff936bb3ea4752557644e69",
+   "sha256": "066c92b9d2accb2fda6a2f71e676fb6526fcc153051b1f04ee7d7c8c96a09989"
+  },
+  {
+   "program": "p11-kit (Debian)",
+   "version": "0.25.5-3",
+   "path": "debian/p11-kit/p11-kit_0.25.5-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/f87543129b0f9879d2c2e2d9d85ce82a70e7304e",
+   "size": 24184,
+   "sha1": "f87543129b0f9879d2c2e2d9d85ce82a70e7304e",
+   "sha256": "3800ea81e4615898813f533834ad37ec270f6f7d4c9413c84e712075a197849c"
+  },
+  {
+   "program": "pam (Debian)",
+   "version": "1.7.0-5",
+   "path": "debian/pam/pam_1.7.0.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/0cc8ae9ba7a17610041e702b70eaba8765f93ced",
+   "size": 801,
+   "sha1": "0cc8ae9ba7a17610041e702b70eaba8765f93ced",
+   "sha256": "7a8ea18ec7d9dd1f8cbf9055c32128cbca8241aa63e9fea44d56ce6f0e15e441"
+  },
+  {
+   "program": "pam (Debian)",
+   "version": "1.7.0-5",
+   "path": "debian/pam/pam_1.7.0.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/935f3a737f834ac94a6600e4e3619de47e0cfa6a",
+   "size": 507824,
+   "sha1": "935f3a737f834ac94a6600e4e3619de47e0cfa6a",
+   "sha256": "57dcd7a6b966ecd5bbd95e1d11173734691e16b68692fa59661cdae9b13b1697"
+  },
+  {
+   "program": "pam (Debian)",
+   "version": "1.7.0-5",
+   "path": "debian/pam/pam_1.7.0-5.dsc",
+   "url": "https://snapshot.debian.org/file/dc44d975a3cee93b2e116db4682b90abc8a11f31",
+   "size": 2210,
+   "sha1": "dc44d975a3cee93b2e116db4682b90abc8a11f31",
+   "sha256": "5c127aa18c7cb52ec9ee91fa2099453b3a851bcc0088e79045384a2a508b341c"
+  },
+  {
+   "program": "pam (Debian)",
+   "version": "1.7.0-5",
+   "path": "debian/pam/pam_1.7.0-5.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/e27bfdcceb1294670f95467e4ce4e2455ce841c7",
+   "size": 145640,
+   "sha1": "e27bfdcceb1294670f95467e4ce4e2455ce841c7",
+   "sha256": "d776d7cb6fc8b08273f96b7f843299356ef13c6756e30468c594ab28faf1701c"
+  },
+  {
+   "program": "pcre2 (Debian)",
+   "version": "10.46-1~deb13u3",
+   "path": "debian/pcre2/pcre2_10.46-1~deb13u3.diff.gz",
+   "url": "https://snapshot.debian.org/file/205a17397d764e25a8b4e86af9d70263e74eff66",
+   "size": 20405,
+   "sha1": "205a17397d764e25a8b4e86af9d70263e74eff66",
+   "sha256": "28734c85365f431a4494c2efe2cdb42ed432673f962e421826f3c3b7aa76c4cf"
+  },
+  {
+   "program": "pcre2 (Debian)",
+   "version": "10.46-1~deb13u3",
+   "path": "debian/pcre2/pcre2_10.46.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/6858f0eb287c8285f53a038c8a95dc43ba51c653",
+   "size": 2718545,
+   "sha1": "6858f0eb287c8285f53a038c8a95dc43ba51c653",
+   "sha256": "8d28d7f2c3b970c3a4bf3776bcbb5adfc923183ce74bc8df1ebaad8c1985bd07"
+  },
+  {
+   "program": "pcre2 (Debian)",
+   "version": "10.46-1~deb13u3",
+   "path": "debian/pcre2/pcre2_10.46-1~deb13u3.dsc",
+   "url": "https://snapshot.debian.org/file/e5fb135d6cf0465aa05ebdd5b5e72c3eb700a52b",
+   "size": 2406,
+   "sha1": "e5fb135d6cf0465aa05ebdd5b5e72c3eb700a52b",
+   "sha256": "5f317534eff1e33f0a5690a866ba2f2c9399c60ce9b74c89039d4de372420c5c"
+  },
+  {
+   "program": "perl (Debian)",
+   "version": "5.40.1-6+deb13u1",
+   "path": "debian/perl/perl_5.40.1-6+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/1c181a089b69ccda8f7adce847dd5d8984e247a7",
+   "size": 186360,
+   "sha1": "1c181a089b69ccda8f7adce847dd5d8984e247a7",
+   "sha256": "5ee76db601d6f4638433ab9b0f5bd5cfb15b102a79d902ff282e762becb7e724"
+  },
+  {
+   "program": "perl (Debian)",
+   "version": "5.40.1-6+deb13u1",
+   "path": "debian/perl/perl_5.40.1.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/4ffe5246c791df884363aed05ba81ba41cb02084",
+   "size": 13930924,
+   "sha1": "4ffe5246c791df884363aed05ba81ba41cb02084",
+   "sha256": "dfa20c2eef2b4af133525610bbb65dd13777ecf998c9c5b1ccf0d308e732ee3f"
+  },
+  {
+   "program": "perl (Debian)",
+   "version": "5.40.1-6+deb13u1",
+   "path": "debian/perl/perl_5.40.1-6+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/735f1a33e381a4037b22f895726d2ffce281b39a",
+   "size": 2404,
+   "sha1": "735f1a33e381a4037b22f895726d2ffce281b39a",
+   "sha256": "92d1cfb32167d77fada7284f1c291de72f93eb896f5cfd58247d020182b403a8"
+  },
+  {
+   "program": "perl (Debian)",
+   "version": "5.40.1-6+deb13u1",
+   "path": "debian/perl/perl_5.40.1.orig-regen-configure.tar.xz",
+   "url": "https://snapshot.debian.org/file/82d1edc45031c917619d2c412c6d5c34a50fde0a",
+   "size": 421056,
+   "sha1": "82d1edc45031c917619d2c412c6d5c34a50fde0a",
+   "sha256": "4ea023d08101443f6ed9dc3bdd9bb5f5e08087678dc9e443d195df22da36209a"
+  },
+  {
+   "program": "procps (Debian)",
+   "version": "2:4.0.4-9",
+   "path": "debian/procps/procps_4.0.4.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/2b859acd7060e9898ac457dbd26dbebf563cc44b",
+   "size": 1401540,
+   "sha1": "2b859acd7060e9898ac457dbd26dbebf563cc44b",
+   "sha256": "22870d6feb2478adb617ce4f09a787addaf2d260c5a8aa7b17d889a962c5e42e"
+  },
+  {
+   "program": "procps (Debian)",
+   "version": "2:4.0.4-9",
+   "path": "debian/procps/procps_4.0.4-9.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/d0129f2f423db17a6012bf90e17a0f3e1f25274e",
+   "size": 45932,
+   "sha1": "d0129f2f423db17a6012bf90e17a0f3e1f25274e",
+   "sha256": "4821ca009f83b05522bc97ddac82661898938323ef0808416bca7830ce19bd97"
+  },
+  {
+   "program": "procps (Debian)",
+   "version": "2:4.0.4-9",
+   "path": "debian/procps/procps_4.0.4-9.dsc",
+   "url": "https://snapshot.debian.org/file/fc0381a50c53b2520c68d75f242370cc730c17e4",
+   "size": 2124,
+   "sha1": "fc0381a50c53b2520c68d75f242370cc730c17e4",
+   "sha256": "0ea43605b8d5d7ac4306af0dcd2d01e237cbaba6603b0cf248dd7cfd4364ac7a"
+  },
+  {
+   "program": "rtmpdump (Debian)",
+   "version": "2.4+20151223.gitfa8646d.1-2",
+   "path": "debian/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1-2.dsc",
+   "url": "https://snapshot.debian.org/file/18a5f721af485184ba7344af8ac78d46e778d065",
+   "size": 2299,
+   "sha1": "18a5f721af485184ba7344af8ac78d46e778d065",
+   "sha256": "a296819cd2ab5880b67ad963ef0867cb10e462f4403e52565aa863eb05bb1370"
+  },
+  {
+   "program": "rtmpdump (Debian)",
+   "version": "2.4+20151223.gitfa8646d.1-2",
+   "path": "debian/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/de95f3e73c8a2b0b6dc3985bf1b6de326a7b535f",
+   "size": 142213,
+   "sha1": "de95f3e73c8a2b0b6dc3985bf1b6de326a7b535f",
+   "sha256": "5c032f5c8cc2937eb55a81a94effdfed3b0a0304b6376147b86f951e225e3ab5"
+  },
+  {
+   "program": "rtmpdump (Debian)",
+   "version": "2.4+20151223.gitfa8646d.1-2",
+   "path": "debian/rtmpdump/rtmpdump_2.4+20151223.gitfa8646d.1-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/f057d66580d48b4ce069e0470c49e4b976803060",
+   "size": 8096,
+   "sha1": "f057d66580d48b4ce069e0470c49e4b976803060",
+   "sha256": "26d47de07d16285e4ca55b0828cbbf1ba35e671f9b3500a87e301fe755d26882"
+  },
+  {
+   "program": "rust-sequoia-sqv (Debian)",
+   "version": "1.3.0-3",
+   "path": "debian/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0-3.dsc",
+   "url": "https://snapshot.debian.org/file/2fa9c040526922b732991ab5e752c7f4b32c2006",
+   "size": 2704,
+   "sha1": "2fa9c040526922b732991ab5e752c7f4b32c2006",
+   "sha256": "98ad852ed30d42d3b0d6ce40d2f56a96fb443cc6fa2caeaa12516fe5bbe544af"
+  },
+  {
+   "program": "rust-sequoia-sqv (Debian)",
+   "version": "1.3.0-3",
+   "path": "debian/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/9178a31edda5e16a872c6c26593d3f0092473154",
+   "size": 140759,
+   "sha1": "9178a31edda5e16a872c6c26593d3f0092473154",
+   "sha256": "8924571d26720b245292ad3c450e4061fcb24890461874790549747bffa35e60"
+  },
+  {
+   "program": "rust-sequoia-sqv (Debian)",
+   "version": "1.3.0-3",
+   "path": "debian/rust-sequoia-sqv/rust-sequoia-sqv_1.3.0-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/b087e30e5a26d8e07eec12b6a3f921b0e0d4bad9",
+   "size": 3876,
+   "sha1": "b087e30e5a26d8e07eec12b6a3f921b0e0d4bad9",
+   "sha256": "be04e0365bc1206617a3e55d507bfce2e972819fb737e23a1112a717cc89b9bc"
+  },
+  {
+   "program": "sed (Debian)",
+   "version": "4.9-2+deb13u1",
+   "path": "debian/sed/sed_4.9.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/8ded1b543f1f558cbd5d7b713602f6a8ee84bde4",
+   "size": 1397092,
+   "sha1": "8ded1b543f1f558cbd5d7b713602f6a8ee84bde4",
+   "sha256": "6e226b732e1cd739464ad6862bd1a1aba42d7982922da7a53519631d24975181"
+  },
+  {
+   "program": "sed (Debian)",
+   "version": "4.9-2+deb13u1",
+   "path": "debian/sed/sed_4.9-2+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/a20e0007bcf83fd3d4af77f6dfc40067dfb620b9",
+   "size": 2047,
+   "sha1": "a20e0007bcf83fd3d4af77f6dfc40067dfb620b9",
+   "sha256": "9fcc5dffe5e712b4631757c057228ae57919aec1cca1c91a80e76719167f443b"
+  },
+  {
+   "program": "sed (Debian)",
+   "version": "4.9-2+deb13u1",
+   "path": "debian/sed/sed_4.9-2+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/c06297931461cd71d87fbf5115980a5a2722d5c7",
+   "size": 63644,
+   "sha1": "c06297931461cd71d87fbf5115980a5a2722d5c7",
+   "sha256": "9c9aacda91e02802f33fb6a1a6e86f80be1bc67b92a4dae009e78f77e26e130a"
+  },
+  {
+   "program": "shadow (Debian)",
+   "version": "1:4.17.4-2",
+   "path": "debian/shadow/shadow_4.17.4.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/6472ed66405924de1f564d0a18f01f12e5ce44d0",
+   "size": 2326584,
+   "sha1": "6472ed66405924de1f564d0a18f01f12e5ce44d0",
+   "sha256": "554801054694ff7d8a7abdf0d6ece34e2f16e111673cc01b8c9ee1278451181e"
+  },
+  {
+   "program": "shadow (Debian)",
+   "version": "1:4.17.4-2",
+   "path": "debian/shadow/shadow_4.17.4.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/7bd20c7d3f803fa040e0778ff8fb01423b61fbdb",
+   "size": 488,
+   "sha1": "7bd20c7d3f803fa040e0778ff8fb01423b61fbdb",
+   "sha256": "82437d2b54790b3a6734c526b757e693cd0c734ec6afd69f9a9cf0eb1dad8dc4"
+  },
+  {
+   "program": "shadow (Debian)",
+   "version": "1:4.17.4-2",
+   "path": "debian/shadow/shadow_4.17.4-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/995c806c27f295af2fc46c9b7b565ada9b6ce9e9",
+   "size": 167792,
+   "sha1": "995c806c27f295af2fc46c9b7b565ada9b6ce9e9",
+   "sha256": "97eaf0b3682a8a1a1ae6e4c4fac00885a7433d2487e636bde7c1c406e66bdb23"
+  },
+  {
+   "program": "shadow (Debian)",
+   "version": "1:4.17.4-2",
+   "path": "debian/shadow/shadow_4.17.4-2.dsc",
+   "url": "https://snapshot.debian.org/file/e4d18b937f954167778fbeb365b5661658a97780",
+   "size": 2851,
+   "sha1": "e4d18b937f954167778fbeb365b5661658a97780",
+   "sha256": "920de0d3be5303f2c0511d5531c1815abc258b15af8f9c511c8aa6d8e1a91a86"
+  },
+  {
+   "program": "sqlite3 (Debian)",
+   "version": "3.46.1-7+deb13u2",
+   "path": "debian/sqlite3/sqlite3_3.46.1.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/0a1dee600409dded148a8595d8f8b7b7c6a3c2a9",
+   "size": 8456776,
+   "sha1": "0a1dee600409dded148a8595d8f8b7b7c6a3c2a9",
+   "sha256": "d0cdd2ece271b29e7ce18095745d892517ee26d0f270065b3a25c2e9eb11639c"
+  },
+  {
+   "program": "sqlite3 (Debian)",
+   "version": "3.46.1-7+deb13u2",
+   "path": "debian/sqlite3/sqlite3_3.46.1.orig-www.tar.xz",
+   "url": "https://snapshot.debian.org/file/17c0f982c06df44a531d8ef3aef8b226b65cf6cd",
+   "size": 5861820,
+   "sha1": "17c0f982c06df44a531d8ef3aef8b226b65cf6cd",
+   "sha256": "648df41a8e532882b1905df45919aae4bafaf74c455f66bc86f1f52f45c8b8f0"
+  },
+  {
+   "program": "sqlite3 (Debian)",
+   "version": "3.46.1-7+deb13u2",
+   "path": "debian/sqlite3/sqlite3_3.46.1-7+deb13u2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/9df0075462130032e1641d6646c01e691dbe0a40",
+   "size": 37084,
+   "sha1": "9df0075462130032e1641d6646c01e691dbe0a40",
+   "sha256": "59d33bc436258603702bb051d645743ab03612b82f79e7c7d638c65127c21261"
+  },
+  {
+   "program": "sqlite3 (Debian)",
+   "version": "3.46.1-7+deb13u2",
+   "path": "debian/sqlite3/sqlite3_3.46.1-7+deb13u2.dsc",
+   "url": "https://snapshot.debian.org/file/e9d9d4e7b5c82a96d3f233e46eb23a35376700eb",
+   "size": 2673,
+   "sha1": "e9d9d4e7b5c82a96d3f233e46eb23a35376700eb",
+   "sha256": "46e1eec171e11108fc436e45309b635b601029726b6ffd3bf435bb474e511638"
+  },
+  {
+   "program": "startpar (Debian)",
+   "version": "0.66-1",
+   "path": "debian/startpar/startpar_0.66-1.dsc",
+   "url": "https://snapshot.debian.org/file/5f78999da93ad8c9346b942ea0b81292fd07c269",
+   "size": 1952,
+   "sha1": "5f78999da93ad8c9346b942ea0b81292fd07c269",
+   "sha256": "f97e0a8fcf526e402fd3a2a7134fed6853c220450141aa2916dece140cba07a8"
+  },
+  {
+   "program": "startpar (Debian)",
+   "version": "0.66-1",
+   "path": "debian/startpar/startpar_0.66-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/7588929b87e803026ef315224016a1d84ec6d508",
+   "size": 7248,
+   "sha1": "7588929b87e803026ef315224016a1d84ec6d508",
+   "sha256": "82f8ca3c91010395615c70b9f9c7911ff52045d5c3db5dafbea314aee586343f"
+  },
+  {
+   "program": "startpar (Debian)",
+   "version": "0.66-1",
+   "path": "debian/startpar/startpar_0.66.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/d399aa1d0307d33231e672c2cd708a0d9ab8217b",
+   "size": 27076,
+   "sha1": "d399aa1d0307d33231e672c2cd708a0d9ab8217b",
+   "sha256": "7eb308ddaaa7789c3d1ce045af31428a7a9aafe1f0fdd19a03530511c80d5d81"
+  },
+  {
+   "program": "sudo (Debian)",
+   "version": "1.9.16p2-3+deb13u2",
+   "path": "debian/sudo/sudo_1.9.16p2.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/00a97d3d10673dfe1f33633fc6992c479015c201",
+   "size": 833,
+   "sha1": "00a97d3d10673dfe1f33633fc6992c479015c201",
+   "sha256": "52f2a33420ffe6cc2e150f056e51fccf9f3abb6e82c094c7b7b89401ffb62c01"
+  },
+  {
+   "program": "sudo (Debian)",
+   "version": "1.9.16p2-3+deb13u2",
+   "path": "debian/sudo/sudo_1.9.16p2-3+deb13u2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/48e82db26e10dde463f9907af4eec08d72f9e4a3",
+   "size": 69124,
+   "sha1": "48e82db26e10dde463f9907af4eec08d72f9e4a3",
+   "sha256": "4479f56745559b879a5ef1a29d3bd41d6b44644888212169eea8c3a363a9b99c"
+  },
+  {
+   "program": "sudo (Debian)",
+   "version": "1.9.16p2-3+deb13u2",
+   "path": "debian/sudo/sudo_1.9.16p2.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/56d9978587a5eec56d9488f80fb234a381ae2eec",
+   "size": 5398419,
+   "sha1": "56d9978587a5eec56d9488f80fb234a381ae2eec",
+   "sha256": "976aa56d3e3b2a75593307864288addb748c9c136e25d95a9cc699aafa77239c"
+  },
+  {
+   "program": "sudo (Debian)",
+   "version": "1.9.16p2-3+deb13u2",
+   "path": "debian/sudo/sudo_1.9.16p2-3+deb13u2.dsc",
+   "url": "https://snapshot.debian.org/file/b6448ab0172d588a5012291ca0fa45fa766f7425",
+   "size": 2740,
+   "sha1": "b6448ab0172d588a5012291ca0fa45fa766f7425",
+   "sha256": "43ba6f6bad19d018e277d6a5a6cdc5245f16d58082f997fc29897081a632bfce"
+  },
+  {
+   "program": "systemd (Debian)",
+   "version": "257.13-1~deb13u1",
+   "path": "debian/systemd/systemd_257.13-1~deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/6f9f1a95623f849371303ee6fd11b95c2b7a2493",
+   "size": 183128,
+   "sha1": "6f9f1a95623f849371303ee6fd11b95c2b7a2493",
+   "sha256": "9c6e435d613b996efcdb3b7dd9a4cebaa745333a3f64dc722f3fad646f1fdc1a"
+  },
+  {
+   "program": "systemd (Debian)",
+   "version": "257.13-1~deb13u1",
+   "path": "debian/systemd/systemd_257.13.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/a30ac2421a76ec05eeb4627e19d94f653279dff0",
+   "size": 16543653,
+   "sha1": "a30ac2421a76ec05eeb4627e19d94f653279dff0",
+   "sha256": "1eb7d5f9ff8a426ff880a3cded9ce819613ba8003ac5ddde9eca162f14ddabe7"
+  },
+  {
+   "program": "systemd (Debian)",
+   "version": "257.13-1~deb13u1",
+   "path": "debian/systemd/systemd_257.13-1~deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/fc07f2628e44c0ddbcc964768730cab7b094d627",
+   "size": 8696,
+   "sha1": "fc07f2628e44c0ddbcc964768730cab7b094d627",
+   "sha256": "1b3405d671a82d1e20c9d99f52d4336aafe8543b28d04e91b7f1f586d3a667c7"
+  },
+  {
+   "program": "sysvinit (Debian)",
+   "version": "3.14-4",
+   "path": "debian/sysvinit/sysvinit_3.14-4.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/03d7606ab74829d04a9db953e2151c15b4391ca4",
+   "size": 122156,
+   "sha1": "03d7606ab74829d04a9db953e2151c15b4391ca4",
+   "sha256": "2ba0aa763232112696bce50ee5acc707a515fcbd5b2c194193bfa7a0a525bff6"
+  },
+  {
+   "program": "sysvinit (Debian)",
+   "version": "3.14-4",
+   "path": "debian/sysvinit/sysvinit_3.14.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/23f55970b5e4fbd904934845950713a43d76ba07",
+   "size": 516357,
+   "sha1": "23f55970b5e4fbd904934845950713a43d76ba07",
+   "sha256": "4e90a148707cf64113fc97343c053f9c0c9589551936b053999dcc69731f295f"
+  },
+  {
+   "program": "sysvinit (Debian)",
+   "version": "3.14-4",
+   "path": "debian/sysvinit/sysvinit_3.14-4.dsc",
+   "url": "https://snapshot.debian.org/file/f8c0e7ebbc91f5312e19f9d97bd4747d007c6b24",
+   "size": 2375,
+   "sha1": "f8c0e7ebbc91f5312e19f9d97bd4747d007c6b24",
+   "sha256": "1cfe65682218077e6f76011f0c5caacc9f2ab214d55893307d4a54c93312ac92"
+  },
+  {
+   "program": "tar (Debian)",
+   "version": "1.35+dfsg-3.1",
+   "path": "debian/tar/tar_1.35+dfsg-3.1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/3741fabff56ede7bf8448ef7f5069b25ca36b761",
+   "size": 21540,
+   "sha1": "3741fabff56ede7bf8448ef7f5069b25ca36b761",
+   "sha256": "0d0278034b82ed84dce04a461879b6e1871e4cb416a0ff04d3d35ff05fc30a53"
+  },
+  {
+   "program": "tar (Debian)",
+   "version": "1.35+dfsg-3.1",
+   "path": "debian/tar/tar_1.35+dfsg.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/d910d9a9dc1252a793ca1837ac4f1080a64fca1f",
+   "size": 2111608,
+   "sha1": "d910d9a9dc1252a793ca1837ac4f1080a64fca1f",
+   "sha256": "9ae57e981c1e73c0eebc2b26c9b0c4497fe310ef1d516ea430efb5470b71f7a8"
+  },
+  {
+   "program": "tar (Debian)",
+   "version": "1.35+dfsg-3.1",
+   "path": "debian/tar/tar_1.35+dfsg-3.1.dsc",
+   "url": "https://snapshot.debian.org/file/f0a9bdc3c47cf3b0e7864db3e7a8876a9d61ebf1",
+   "size": 2017,
+   "sha1": "f0a9bdc3c47cf3b0e7864db3e7a8876a9d61ebf1",
+   "sha256": "5bb58d4966d94c99a9f1b182676089ecc05058d62fdb927f5c07539d9cda4077"
+  },
+  {
+   "program": "tmux (Debian)",
+   "version": "3.5a-3",
+   "path": "debian/tmux/tmux_3.5a.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/16f3fab529d86b7502ec519e5615263a41feaead",
+   "size": 715619,
+   "sha1": "16f3fab529d86b7502ec519e5615263a41feaead",
+   "sha256": "16216bd0877170dfcc64157085ba9013610b12b082548c7c9542cc0103198951"
+  },
+  {
+   "program": "tmux (Debian)",
+   "version": "3.5a-3",
+   "path": "debian/tmux/tmux_3.5a-3.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/172bc3a3cca6126f8f2e15017f2c8dd36c1fe488",
+   "size": 16796,
+   "sha1": "172bc3a3cca6126f8f2e15017f2c8dd36c1fe488",
+   "sha256": "7fb70bc549dd3c19745fae952009403fbce1c546e05a19eca72e1b4bbd1c2f86"
+  },
+  {
+   "program": "tmux (Debian)",
+   "version": "3.5a-3",
+   "path": "debian/tmux/tmux_3.5a-3.dsc",
+   "url": "https://snapshot.debian.org/file/900125c3c796e7e1c31d3dbfa3d51cf331bb8263",
+   "size": 1958,
+   "sha1": "900125c3c796e7e1c31d3dbfa3d51cf331bb8263",
+   "sha256": "c330747f6a907a2a6b6e31c86f9169b8d74b492c4ea4a1e2c3506946c6a6d923"
+  },
+  {
+   "program": "tzdata (Debian)",
+   "version": "2026f-0+deb13u1",
+   "path": "debian/tzdata/tzdata_2026f-0+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/0d0a54d527c3dbf9b11ac02badbc445cdc10239f",
+   "size": 128876,
+   "sha1": "0d0a54d527c3dbf9b11ac02badbc445cdc10239f",
+   "sha256": "1e591c778ef71dc461cdc3d16841edb48872c536cd04a27bf2ad86187126388c"
+  },
+  {
+   "program": "tzdata (Debian)",
+   "version": "2026f-0+deb13u1",
+   "path": "debian/tzdata/tzdata_2026f.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/18ef1f36d1704f1613b31b56eeada48e16c9a3e7",
+   "size": 483310,
+   "sha1": "18ef1f36d1704f1613b31b56eeada48e16c9a3e7",
+   "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d"
+  },
+  {
+   "program": "tzdata (Debian)",
+   "version": "2026f-0+deb13u1",
+   "path": "debian/tzdata/tzdata_2026f-0+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/97c9e345a2c4c28dc15f6a4449082efdc6e1209f",
+   "size": 2466,
+   "sha1": "97c9e345a2c4c28dc15f6a4449082efdc6e1209f",
+   "sha256": "5b054ca653d94f5c26e8485f002915cff2e542bd5be473b224708ae301c2f9df"
+  },
+  {
+   "program": "tzdata (Debian)",
+   "version": "2026f-0+deb13u1",
+   "path": "debian/tzdata/tzdata_2026f.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/a3c920bd1fec58a6071ae932df5ecbd02bbb35cf",
+   "size": 833,
+   "sha1": "a3c920bd1fec58a6071ae932df5ecbd02bbb35cf",
+   "sha256": "21d673c017910cf47e392e2e8e23a855ed22456da16a9a26ae714bd1e723255d"
+  },
+  {
+   "program": "unzip (Debian)",
+   "version": "6.0-29+deb13u1",
+   "path": "debian/unzip/unzip_6.0-29+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/42334eabbc696974f21dfce2a68823e97a76a79c",
+   "size": 1495,
+   "sha1": "42334eabbc696974f21dfce2a68823e97a76a79c",
+   "sha256": "b700df33b987c07f3d6435b175e0c2c924368d8c6e4efdcd2adf730ed69d4405"
+  },
+  {
+   "program": "unzip (Debian)",
+   "version": "6.0-29+deb13u1",
+   "path": "debian/unzip/unzip_6.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/abf7de8a4018a983590ed6f5cbd990d4740f8a22",
+   "size": 1376845,
+   "sha1": "abf7de8a4018a983590ed6f5cbd990d4740f8a22",
+   "sha256": "036d96991646d0449ed0aa952e4fbe21b476ce994abc276e49d30e686708bd37"
+  },
+  {
+   "program": "unzip (Debian)",
+   "version": "6.0-29+deb13u1",
+   "path": "debian/unzip/unzip_6.0-29+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/e454737ecda044fbfa4172f282d1b437a1257939",
+   "size": 27112,
+   "sha1": "e454737ecda044fbfa4172f282d1b437a1257939",
+   "sha256": "32716adbdf903ee4e7e28f8c9884fc3459b22b2214e0ff4cefc0ab9839f43481"
+  },
+  {
+   "program": "util-linux (Debian)",
+   "version": "2.41.5-0+deb13u1",
+   "path": "debian/util-linux/util-linux_2.41.5-0+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/44d5f01ef357eca57a89f86125392fed89a8b14b",
+   "size": 107604,
+   "sha1": "44d5f01ef357eca57a89f86125392fed89a8b14b",
+   "sha256": "5b327ccd22f0f4ed28a389870aa51d04ecedb8693e52a1d122850f2b3188cbf6"
+  },
+  {
+   "program": "util-linux (Debian)",
+   "version": "2.41.5-0+deb13u1",
+   "path": "debian/util-linux/util-linux_2.41.5.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/aad638b4dea74be6227238f5e6398a8f54daefb4",
+   "size": 9474992,
+   "sha1": "aad638b4dea74be6227238f5e6398a8f54daefb4",
+   "sha256": "f586e35d320ff537aab3ffeca37e9ecd482ccbe013590db4429a414d8aa6a728"
+  },
+  {
+   "program": "util-linux (Debian)",
+   "version": "2.41.5-0+deb13u1",
+   "path": "debian/util-linux/util-linux_2.41.5-0+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/af0f23320ed30c50ca540273f6f659b152be2c6f",
+   "size": 4988,
+   "sha1": "af0f23320ed30c50ca540273f6f659b152be2c6f",
+   "sha256": "43e9b2cbebd10fdc598c4ad10217c8202c28de53af6eafc892c8e9b5cbf3a3a5"
+  },
+  {
+   "program": "vim (Debian)",
+   "version": "2:9.1.1230-2+deb13u2",
+   "path": "debian/vim/vim_9.1.1230-2+deb13u2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/16e76b357c4185e8f93bce3027394d7828f1ed4b",
+   "size": 241896,
+   "sha1": "16e76b357c4185e8f93bce3027394d7828f1ed4b",
+   "sha256": "9de32237bc1ba6410665b753a6f17a476c4fbf053022cc7080bfb33fa6bbba77"
+  },
+  {
+   "program": "vim (Debian)",
+   "version": "2:9.1.1230-2+deb13u2",
+   "path": "debian/vim/vim_9.1.1230.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/5791f48be554abc98765f7b665f4d65913450326",
+   "size": 12331388,
+   "sha1": "5791f48be554abc98765f7b665f4d65913450326",
+   "sha256": "203640cca8fa97603868ef42f34eeb723803ab15fd141b68b1cba54b7993b2bf"
+  },
+  {
+   "program": "vim (Debian)",
+   "version": "2:9.1.1230-2+deb13u2",
+   "path": "debian/vim/vim_9.1.1230-2+deb13u2.dsc",
+   "url": "https://snapshot.debian.org/file/ddf86ec6a2646b78d09b6a25e17e12f38244c009",
+   "size": 3086,
+   "sha1": "ddf86ec6a2646b78d09b6a25e17e12f38244c009",
+   "sha256": "55aea44ce4e3527ce4c5c87320847541afd52b79ab7caa0fa7e9bf31e7724e44"
+  },
+  {
+   "program": "wget (Debian)",
+   "version": "1.25.0-2",
+   "path": "debian/wget/wget_1.25.0.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/5c78a4c496f85935ec3a345088f41fbe1835fd88",
+   "size": 854,
+   "sha1": "5c78a4c496f85935ec3a345088f41fbe1835fd88",
+   "sha256": "47f0989685931c3df6166061069659bc13a75b221a62041625007fa2dad7411b"
+  },
+  {
+   "program": "wget (Debian)",
+   "version": "1.25.0-2",
+   "path": "debian/wget/wget_1.25.0-2.dsc",
+   "url": "https://snapshot.debian.org/file/6653c4500ffa8e2ccdb786628b1328180ae4bf5c",
+   "size": 2251,
+   "sha1": "6653c4500ffa8e2ccdb786628b1328180ae4bf5c",
+   "sha256": "32caf133042db927360a8c35357e4b2877eb83ff0ca144ceb64508947d894f55"
+  },
+  {
+   "program": "wget (Debian)",
+   "version": "1.25.0-2",
+   "path": "debian/wget/wget_1.25.0.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/939b74b0759a2e5f57ec9ac12f5b4403fd9cf5cf",
+   "size": 5263736,
+   "sha1": "939b74b0759a2e5f57ec9ac12f5b4403fd9cf5cf",
+   "sha256": "766e48423e79359ea31e41db9e5c289675947a7fcf2efdcedb726ac9d0da3784"
+  },
+  {
+   "program": "wget (Debian)",
+   "version": "1.25.0-2",
+   "path": "debian/wget/wget_1.25.0-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/a71de23e8268e8ad6bbb26273129525672b98a21",
+   "size": 27884,
+   "sha1": "a71de23e8268e8ad6bbb26273129525672b98a21",
+   "sha256": "45d4411e892d12af710ddff536d2daf430031387e336153f5f996cf536487b90"
+  },
+  {
+   "program": "xcb-util-cursor (Debian)",
+   "version": "0.1.5-1",
+   "path": "debian/xcb-util-cursor/xcb-util-cursor_0.1.5-1.dsc",
+   "url": "https://snapshot.debian.org/file/3e0a1dd3ccf3f205ff0b42400fe56639a95e4f2f",
+   "size": 2438,
+   "sha1": "3e0a1dd3ccf3f205ff0b42400fe56639a95e4f2f",
+   "sha256": "aa79cbfe69c46530dda23117764fe3afb39658b86167489a948f4e631ce8be99"
+  },
+  {
+   "program": "xcb-util-cursor (Debian)",
+   "version": "0.1.5-1",
+   "path": "debian/xcb-util-cursor/xcb-util-cursor_0.1.5.orig.tar.gz.asc",
+   "url": "https://snapshot.debian.org/file/7304a82e255d0c70f7f6224e55b7ed82a15428eb",
+   "size": 833,
+   "sha1": "7304a82e255d0c70f7f6224e55b7ed82a15428eb",
+   "sha256": "6b6c6bf13f787a129c776981a773a83c248c3bc13ba91c8fbf416016587de940"
+  },
+  {
+   "program": "xcb-util-cursor (Debian)",
+   "version": "0.1.5-1",
+   "path": "debian/xcb-util-cursor/xcb-util-cursor_0.1.5.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/c6f47decb66d7bb0acbf60049aabd78322b8d056",
+   "size": 393852,
+   "sha1": "c6f47decb66d7bb0acbf60049aabd78322b8d056",
+   "sha256": "0e9c5446dc6f3beb8af6ebfcc9e27bcc6da6fe2860f7fc07b99144dfa568e93b"
+  },
+  {
+   "program": "xcb-util-cursor (Debian)",
+   "version": "0.1.5-1",
+   "path": "debian/xcb-util-cursor/xcb-util-cursor_0.1.5-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/fa237f3df71b94a0fc0534ecffa4cb2af295658f",
+   "size": 6036,
+   "sha1": "fa237f3df71b94a0fc0534ecffa4cb2af295658f",
+   "sha256": "f98510516fed3b76211246d9f6325e565be47c12c4a36e364eb01fbbdb77487a"
+  },
+  {
+   "program": "xcb-util-image (Debian)",
+   "version": "0.4.0-2",
+   "path": "debian/xcb-util-image/xcb-util-image_0.4.0-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/6e633183ce87f01366267f873e6d7851d627d364",
+   "size": 4508,
+   "sha1": "6e633183ce87f01366267f873e6d7851d627d364",
+   "sha256": "cf7d3d2ee9b462c93ba51f95857e2044b5e1b5d91bb5b88be71b2d1aacc2f025"
+  },
+  {
+   "program": "xcb-util-image (Debian)",
+   "version": "0.4.0-2",
+   "path": "debian/xcb-util-image/xcb-util-image_0.4.0.orig.tar.bz2",
+   "url": "https://snapshot.debian.org/file/c9c9361781911a47b28f74fc6ebe0abd1273fae4",
+   "size": 327891,
+   "sha1": "c9c9361781911a47b28f74fc6ebe0abd1273fae4",
+   "sha256": "2db96a37d78831d643538dd1b595d7d712e04bdccf8896a5e18ce0f398ea2ffc"
+  },
+  {
+   "program": "xcb-util-image (Debian)",
+   "version": "0.4.0-2",
+   "path": "debian/xcb-util-image/xcb-util-image_0.4.0-2.dsc",
+   "url": "https://snapshot.debian.org/file/dafbeac115c8c98a0526fc767169950c5a5c7166",
+   "size": 2121,
+   "sha1": "dafbeac115c8c98a0526fc767169950c5a5c7166",
+   "sha256": "6a01c919e437b18ecd00c02c7ed1a5b0ff85cd0e3f7effd89ac8226a3fa5e299"
+  },
+  {
+   "program": "xcb-util-renderutil (Debian)",
+   "version": "0.3.10-1",
+   "path": "debian/xcb-util-renderutil/xcb-util-renderutil_0.3.10-1.dsc",
+   "url": "https://snapshot.debian.org/file/1e8b38f457ddb2edd242abaecbb0ad81d6c07bd0",
+   "size": 2178,
+   "sha1": "1e8b38f457ddb2edd242abaecbb0ad81d6c07bd0",
+   "sha256": "057a2d5c2c0a5589d4b3f21f977e21151eefbe496aa7a721eea82da9ea5b93fa"
+  },
+  {
+   "program": "xcb-util-renderutil (Debian)",
+   "version": "0.3.10-1",
+   "path": "debian/xcb-util-renderutil/xcb-util-renderutil_0.3.10.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/574653197fae818a0d70464aecff6294047ed6c5",
+   "size": 262028,
+   "sha1": "574653197fae818a0d70464aecff6294047ed6c5",
+   "sha256": "3e15d4f0e22d8ddbfbb9f5d77db43eacd7a304029bf25a6166cc63caa96d04ba"
+  },
+  {
+   "program": "xcb-util-renderutil (Debian)",
+   "version": "0.3.10-1",
+   "path": "debian/xcb-util-renderutil/xcb-util-renderutil_0.3.10-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/f3ab0d1c718b57a5d85658fa32199e6eda483d13",
+   "size": 4468,
+   "sha1": "f3ab0d1c718b57a5d85658fa32199e6eda483d13",
+   "sha256": "4fb74b95e97a0571e50863c04c59877b9954dd2da3a628622b4772bb28790e07"
+  },
+  {
+   "program": "xcb-util (Debian)",
+   "version": "0.4.1-1",
+   "path": "debian/xcb-util/xcb-util_0.4.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/2b74c2d04ecedffd9d14d08895635226cc01ed45",
+   "size": 393791,
+   "sha1": "2b74c2d04ecedffd9d14d08895635226cc01ed45",
+   "sha256": "21c6e720162858f15fe686cef833cf96a3e2a79875f84007d76f6d00417f593a"
+  },
+  {
+   "program": "xcb-util (Debian)",
+   "version": "0.4.1-1",
+   "path": "debian/xcb-util/xcb-util_0.4.1-1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/591537ed2c409ff5bcf17fbd64a7d519a35a43b1",
+   "size": 4412,
+   "sha1": "591537ed2c409ff5bcf17fbd64a7d519a35a43b1",
+   "sha256": "f919c696d7e5d1fcdea19cd1c2361e5255fd4f0219c046a5c6ad9deca0ec6cf7"
+  },
+  {
+   "program": "xcb-util (Debian)",
+   "version": "0.4.1-1",
+   "path": "debian/xcb-util/xcb-util_0.4.1-1.dsc",
+   "url": "https://snapshot.debian.org/file/feaca62833f46be4569e72d115dd6f51b9dabd7a",
+   "size": 2082,
+   "sha1": "feaca62833f46be4569e72d115dd6f51b9dabd7a",
+   "sha256": "fb2daff4f1f72efeef1a07ae34ecdec0d74aabc7039ee77afcbd5aa4ec31d7b8"
+  },
+  {
+   "program": "xxhash (Debian)",
+   "version": "0.8.3-2",
+   "path": "debian/xxhash/xxhash_0.8.3-2.dsc",
+   "url": "https://snapshot.debian.org/file/226be1e33182d1835530149ecbd67c4a6dc4cca8",
+   "size": 1969,
+   "sha1": "226be1e33182d1835530149ecbd67c4a6dc4cca8",
+   "sha256": "9d1f7aaace7871fbdb8775d756c6eaca84e6ad5d8e9c6ac465b7e0adc06ff90c"
+  },
+  {
+   "program": "xxhash (Debian)",
+   "version": "0.8.3-2",
+   "path": "debian/xxhash/xxhash_0.8.3-2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/61e2b4577bb87fc219135cf9bd5b95b5e93e935d",
+   "size": 5144,
+   "sha1": "61e2b4577bb87fc219135cf9bd5b95b5e93e935d",
+   "sha256": "13824bfb2b2367225dfe3090d0ae050614f1c470a47db7232a2e9d4b2b14ad31"
+  },
+  {
+   "program": "xxhash (Debian)",
+   "version": "0.8.3-2",
+   "path": "debian/xxhash/xxhash_0.8.3.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/6caf7421bbcb2be76006f31ab514d484a8d8b628",
+   "size": 1147630,
+   "sha1": "6caf7421bbcb2be76006f31ab514d484a8d8b628",
+   "sha256": "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80"
+  },
+  {
+   "program": "xz-utils (Debian)",
+   "version": "5.8.1-1+deb13u2",
+   "path": "debian/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc",
+   "url": "https://snapshot.debian.org/file/183b0cf1dce421176532909902d728165be3748b",
+   "size": 2562,
+   "sha1": "183b0cf1dce421176532909902d728165be3748b",
+   "sha256": "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc"
+  },
+  {
+   "program": "xz-utils (Debian)",
+   "version": "5.8.1-1+deb13u2",
+   "path": "debian/xz-utils/xz-utils_5.8.1.orig.tar.xz.asc",
+   "url": "https://snapshot.debian.org/file/3658f92b0eec052a58ca69fa3c12c5b095a05fc6",
+   "size": 833,
+   "sha1": "3658f92b0eec052a58ca69fa3c12c5b095a05fc6",
+   "sha256": "4138f4ceca1aa7fd2085fb15a23f6d495d27bca6d3c49c429a8520ea622c27ae"
+  },
+  {
+   "program": "xz-utils (Debian)",
+   "version": "5.8.1-1+deb13u2",
+   "path": "debian/xz-utils/xz-utils_5.8.1-1+deb13u2.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/4d9c41375f1fcc5f8ee0f803e8853257e576da7b",
+   "size": 28044,
+   "sha1": "4d9c41375f1fcc5f8ee0f803e8853257e576da7b",
+   "sha256": "7dfcff43a8035561c4860a4893f7cf9de5e977e79a90aee4d101053e21912cb0"
+  },
+  {
+   "program": "xz-utils (Debian)",
+   "version": "5.8.1-1+deb13u2",
+   "path": "debian/xz-utils/xz-utils_5.8.1.orig.tar.xz",
+   "url": "https://snapshot.debian.org/file/c29df8058b6279bfab2744f3e79b2940229207a3",
+   "size": 1461872,
+   "sha1": "c29df8058b6279bfab2744f3e79b2940229207a3",
+   "sha256": "0b54f79df85912504de0b14aec7971e3f964491af1812d83447005807513cd9e"
+  },
+  {
+   "program": "zlib (Debian)",
+   "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+   "path": "debian/zlib/zlib_1.3.dfsg+really1.3.1.orig.tar.gz",
+   "url": "https://snapshot.debian.org/file/3b19b81105d3436095134a648c521b678905eaac",
+   "size": 1325737,
+   "sha1": "3b19b81105d3436095134a648c521b678905eaac",
+   "sha256": "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb"
+  },
+  {
+   "program": "zlib (Debian)",
+   "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+   "path": "debian/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz",
+   "url": "https://snapshot.debian.org/file/64f0e544f965d01678d0183559d4ae0a7a8d99ec",
+   "size": 17836,
+   "sha1": "64f0e544f965d01678d0183559d4ae0a7a8d99ec",
+   "sha256": "4e99de80447700cf16ecf8ed3e77fabb39f085a5fffc66713466ccf07397cc04"
+  },
+  {
+   "program": "zlib (Debian)",
+   "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+   "path": "debian/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc",
+   "url": "https://snapshot.debian.org/file/9fc34f82c50cc1042f5cad4a9a3656014d13c967",
+   "size": 3271,
+   "sha1": "9fc34f82c50cc1042f5cad4a9a3656014d13c967",
+   "sha256": "7954224611bd043d62c094abf81cefcf9d97276479fc495767fcbc92cc6552f2"
+  }
+ ]
+}
