@@ -62,10 +62,32 @@ class Sources(unittest.TestCase):
             self.assertEqual((failed == [], (self.dir / "q/b.tar").exists()), (kept, kept))
             self.assertFalse((self.dir / "q/b.tar.part").exists())
 
+    def test_a_file_in_parts(self):
+        whole, one, two = self.dir / "q/b.tar", self.dir / "q/b.tar.part0", self.dir / "q/b.tar.part1"
+        self.rows[2]["parts"] = [{"path": "q/b.tar.part0", "size": 4, "sha256": sha(B[:4])}, {"path": "q/b.tar.part1", "size": len(B) - 4, "sha256": sha(B[4:])}]
+        self.assertEqual(self.check()[0], 0)  # (the whole file alone)
+        one.write_bytes(B[:4]), two.write_bytes(B[4:])
+        self.assertEqual(self.check()[0], 0)  # (both)
+        whole.unlink()
+        self.assertEqual(self.check()[0], 0)  # (the parts alone, which need no fetch)
+        with mock.patch.object(sources.urllib.request, "urlopen", side_effect=AssertionError):
+            self.assertEqual(sources.fetch_all([self.rows[2]], self.dir), [])
+        two.write_bytes(B[4:].upper())
+        self.assertIn("q/b.tar.part1: sha256", self.check()[1])
+        self.assertIn("q/b.tar: its parts joined: sha256", self.check()[1])
+        two.unlink()
+        self.assertIn("q/b.tar: missing", self.check()[1])
+        two.write_bytes(B[4:])
+        self.rows[2]["sha256"] = sha(A)  # (each part right, not the whole)
+        self.assertIn("its parts joined", self.check()[1])
+
     def test_paths_stay_in_the_folder(self):
         for path in ("../x", "/x", "a/../x", "a//x"):
             f = self.dir / "list.json"
             f.write_text(json.dumps({"files": [row(path, A)]}))
+            with mock.patch.object(sources, "LIST", f), self.assertRaises(SystemExit):
+                sources.load()
+            f.write_text(json.dumps({"files": [row("x", A, parts=[{"path": path}])]}))
             with mock.patch.object(sources, "LIST", f), self.assertRaises(SystemExit):
                 sources.load()
 

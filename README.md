@@ -14,13 +14,21 @@ When Claude or Codex works in your browser with [Sagebrush](https://github.com/s
 
 Every file is as its makers published it. Each program is under its own license, which is in its source.
 
-`sources.json` lists every file with its address, size and sha256. The files are in `files`, except the Linux kernel's, `linux-7.3.8.tar.xz`: it is too large for this repository and will be added later. Until then you can fetch it from kernel.org, at the address in `sources.json`, which also has its sha256. To fetch every file from its makers and check it:
+`sources.json` lists every file with its address, size and sha256. The files are in `files`, the Linux kernel's in two parts, because GitHub takes no file as large as that. This joins them:
+
+```sh
+cat files/linux/linux-7.3.8.tar.xz.part0 files/linux/linux-7.3.8.tar.xz.part1 > files/linux/linux-7.3.8.tar.xz
+```
+
+The sha256 of the joined file is `92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec`.
+
+To check all the files, joined or not: `python3 sources.py check`. To fetch every file from its makers instead, and check it:
 
 ```sh
 python3 sources.py fetch FOLDER
 ```
 
-To check files you already have, without the network: `python3 sources.py check FOLDER`.
+To check files in another folder, without the network: `python3 sources.py check FOLDER`.
 
 ## How it is built
 

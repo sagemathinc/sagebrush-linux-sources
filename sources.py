@@ -7,7 +7,8 @@
   python3 sources.py pin [FOLDER]     for a new entry without a sha256: fetch it, and write its size and sha256
 
 A file is right when its size and sha256 are the list's. Debian's files are also compared with the sha256 sums in the
-.dsc file of their package. A download is kept only once it is right. Exit status 1 if anything is missing or wrong.
+.dsc file of their package. A file with "parts" in the list may be there in these parts instead: they are right when each
+is, and when joined they are the file. A download is kept only once it is right. Exit status 1 if anything is missing or wrong.
 """
 import hashlib, json, os, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -21,30 +22,33 @@ HEX = re.compile(r"[0-9a-f]{64}")
 def load():
     rows = json.loads(LIST.read_text())["files"]
     seen = set()
-    for r in rows:
+    for r in [x for r in rows for x in (r, *r.get("parts", []))]:
         p = PurePosixPath(r["path"])
         if p.is_absolute() or ".." in p.parts or "\\" in r["path"] or str(p) != r["path"]:
             sys.exit(f"not a plain path: {r['path']}")
         if r["path"] in seen:
             sys.exit(f"listed twice: {r['path']}")
+        seen.add(r["path"])
+    for r in rows:
         if not r["url"].startswith("https://"):
             sys.exit(f"not https: {r['url']}")
-        seen.add(r["path"])
     return rows
 
 
-def sums(path):
+def sums(*paths):
+    """Size, sha256 and sha1 of a file, or of several joined."""
     a, b, size = hashlib.sha256(), hashlib.sha1(), 0
-    with open(path, "rb") as f:
-        while block := f.read(1 << 20):
-            a.update(block), b.update(block)
-            size += len(block)
+    for path in paths:
+        with open(path, "rb") as f:
+            while block := f.read(1 << 20):
+                a.update(block), b.update(block)
+                size += len(block)
     return size, a.hexdigest(), b.hexdigest()
 
 
-def wrong(row, path):
-    """What is wrong with the file, or None."""
-    size, sha256, sha1 = sums(path)
+def wrong(row, *paths):
+    """What is wrong with the file (or with its parts, joined), or None."""
+    size, sha256, sha1 = sums(*paths)
     if row.get("size") not in (None, size):
         return f"size {size}, not {row['size']}"
     if row.get("sha256") not in (None, sha256):
@@ -54,9 +58,15 @@ def wrong(row, path):
     return None
 
 
+def in_parts(row, folder):
+    """The paths of the file's parts if it is there only in parts, all of them; else None."""
+    paths = [folder / p["path"] for p in row.get("parts", [])]
+    return paths if paths and not (folder / row["path"]).exists() and all(p.is_file() for p in paths) else None
+
+
 def fetch(row, folder, pin=False):
     path = folder / row["path"]
-    if path.exists():
+    if path.exists() or in_parts(row, folder):
         return
     if not pin and not HEX.fullmatch(row.get("sha256") or ""):
         raise RuntimeError("no sha256 in the list")
@@ -118,11 +128,18 @@ def check(rows, folder):
         path = folder / r["path"]
         if not HEX.fullmatch(r.get("sha256") or ""):
             say(r["path"], "no sha256 in the list")
+        elif paths := in_parts(r, folder):
+            if what := wrong(r, *paths):
+                say(r["path"], f"its parts joined: {what}")
         elif not path.is_file():
             say(r["path"], "missing")
         elif what := wrong(r, path):
             say(r["path"], what)
+        for p in r.get("parts", []):
+            if (folder / p["path"]).is_file() and (what := wrong(p, folder / p["path"])):
+                say(p["path"], what)
     listed = {r["path"]: r for r in rows}
+    parts = {p["path"]: p for r in rows for p in r.get("parts", [])}
     packages = 0
     for r in rows:
         if not r["path"].endswith(".dsc") or not (folder / r["path"]).is_file():
@@ -142,7 +159,7 @@ def check(rows, folder):
                 say(p, "isn't named by its package's .dsc")
     if folder.is_dir():
         for p in sorted(folder.rglob("*")):
-            if p.is_file() and p.relative_to(folder).as_posix() not in listed:
+            if p.is_file() and p.relative_to(folder).as_posix() not in listed | parts:
                 say(p.relative_to(folder).as_posix(), "isn't in the list")
     size = sum(r.get("size") or 0 for r in rows)
     print(f"{len(rows)} files, {size} bytes, {packages} Debian packages: " + (f"{bad} WRONG" if bad else "all right"))
@@ -150,6 +167,8 @@ def check(rows, folder):
 
 
 def write_sums(rows):
+    """What this repository has: of a file in parts, the parts."""
+    rows = [x for r in rows for x in (r.get("parts") or [r])]
     (HERE / "SHA256SUMS").write_text("".join(f"{r['sha256']}  {r['path']}\n" for r in rows))
 
 

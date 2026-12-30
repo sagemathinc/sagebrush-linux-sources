@@ -7,7 +7,19 @@
    "path": "linux/linux-7.3.8.tar.xz",
    "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
    "size": 162697748,
-   "sha256": "92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec"
+   "sha256": "92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec",
+   "parts": [
+    {
+     "path": "linux/linux-7.3.8.tar.xz.part0",
+     "size": 90000000,
+     "sha256": "9cad808e7ff8c6b853f77ba29fe5a82b8306ce561ed9c044f693cc82fb2da9e7"
+    },
+    {
+     "path": "linux/linux-7.3.8.tar.xz.part1",
+     "size": 72697748,
+     "sha256": "3f1bdde3b831bb2d90f2ae546764ad177624f7319f2521fb5aa5ca69af4d059f"
+    }
+   ]
   },
   {
    "program": "unkernel",
